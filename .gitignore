@@ -1,0 +1,41 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+kubeconfig
+*.kubeconfig
+.kube/
+secrets/
+*.token
+token.txt
+
+# JVM dumps and recordings (store findings.md instead)
+*.hprof
+*.jfr
+*.core
+core.*
+
+# Build output
+target/
+build/
+out/
+bin/
+*.class
+.gradle/
+
+# Go
+vendor/
+
+# Editors / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+.obsidian/
+
+# Archives and large binaries
+*.zip
+*.tar
+*.tar.gz
+*.jar
