@@ -39,3 +39,7 @@ vendor/
 *.tar
 *.tar.gz
 *.jar
+
+# Python
+__pycache__/
+*.pyc
