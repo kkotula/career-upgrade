@@ -1,14 +1,14 @@
 # AI engineering with Claude: roadmap
-> DRAFT 2026-12-09, checked against all five official exam guides; not frozen yet. 5 phases, 42 topics, one exam per phase. Freeze after Krzysztof's OK.
+> Baseline frozen 2026-12-09 (5 phases, 42 topics, one exam per phase), checked against all five official exam guides. The current path is the topic files.
 
 Topic ids are `ai-engineering/<id>`. "Guide" = the exam guide's domain (weight), from
 `reference/exam-guides/`. "Course" = the Partner Academy prep module. Hours are rough
 estimates for Krzysztof starting from zero, practice included.
 
-## Baseline (DRAFT, to be frozen on approval)
+## Baseline (frozen 2026-12-09, do not edit)
 
 ### Phase 1: Claude power user + Python → Associate, Wed 27 Jan 2027
-2026-12-14 → 2027-01-26 (6 weeks; 21 Dec – 3 Jan light). ~25 h Associate + ~15 h Python.
+2026-12-10 → 2027-01-26 (7 weeks; 21 Dec – 3 Jan light). ~25 h Associate + ~15 h Python.
 Course: *Claude Certified Associate – Foundations Prep Course* (8 lessons, ~6.5 h);
 *AI Fluency: Framework & Foundations*.
 The exam is about the claude.ai apps: chat, Projects, Artifacts, model and effort
@@ -26,7 +26,7 @@ Gmail, Calendar), memory and incognito chats. It tests judgment, not published f
 | 6 | `configuration-knowledge` | Project config (instructions vs knowledge vs Skill), connectors vs uploads, persistent instructions, diagnosing degraded configs layer by layer | D5 Configuration and Knowledge Management (15%) |
 | 7 | `responsible-use` | Use-case appropriateness and Usage Policy; data classification, redaction, de-identification, memory and incognito; policy gap vs training gap | D6 Responsible Use, Data Protection, Governance (17%) |
 | 8 | `ccao-readiness` | Hands-on checklist (a Project with instructions, knowledge and a Skill; a connector; memory review); the guide's sample questions; mocks; weak spots | all |
-| 9 | `python-for-java-devs` | Parallel track, ~30 min a day from January: uv and venvs, syntax and idioms vs Java, typing, dataclasses, exceptions, async, httpx, pytest, JSON | prerequisite for Phase 2 |
+| 9 | `python-for-java-devs` | Parallel track in Block B, ~30 min, from 2026-12-10: uv and venvs, syntax and idioms vs Java, typing, dataclasses, exceptions, async, httpx, pytest, JSON | prerequisite for Phase 2 |
 
 ### Phase 2: Building with Claude → Developer – Foundations, Wed 21 Apr 2027
 2027-01-28 → 2027-04-20 (12 weeks). ~70 h.

@@ -1,0 +1,46 @@
+---
+subject: ai-engineering
+phase: 1
+order: 9
+status: not-started
+confidence: 1
+origin: baseline
+added: 2026-12-09
+updated: 2026-12-09
+---
+# Python for Java developers
+> Parallel track in Block B, ~30 min, from 2026-12-10: uv and venvs, syntax and idioms vs Java, typing, dataclasses, exceptions, async, httpx, pytest, JSON
+
+- **Exam guide:** prerequisite for Phase 2
+- **Related:** [roadmap](../roadmap.md)
+
+## Plan (agreed 2026-12-09)
+Java-contrast track in Block B, ~30 min a session, 16 sessions + capstone, from
+2026-12-10, finishing around the Associate exam (2027-01-27). Goal: scripting and
+small-service fluency, so Python never slows down Phase 2. Not tested by the exams
+(no code in any guide's samples); it's the tool for the builds the exams assume.
+Session format: how it works (Java contrast) → predictions → timed build drill → `cu log`.
+Commands are given, typed by hand. Reference: the official tutorial (docs.python.org).
+
+| # | Module | Java contrast | Drill idea |
+|---|---|---|---|
+| 1 | Setup and running: `uv`, REPL, scripts, `pyproject.toml`, venvs | Maven/Gradle + JDK vs uv + venv | small CLI with arguments |
+| 2 | Core syntax and types: functions, default/keyword args, f-strings, `None`, truthiness | static vs dynamic typing; everything is an object | predict-the-output rounds, a text tool |
+| 3 | Collections: list, dict, set, tuple; comprehensions, slicing, unpacking, `enumerate`/`zip`, sort by key | streams vs comprehensions | count and rank things in a log |
+| 4 | Classes and data: classes, `@dataclass`, `__repr__`/`__eq__`, enums, duck typing, `Protocol` | records, interfaces, POJOs | model drills and attempts |
+| 5 | Errors, files, JSON: exceptions, `with`, `pathlib`, `json` | unchecked-only exceptions; try-with-resources | summarise `data/log.jsonl` |
+| 6 | Modules and typing: imports, `__main__`, type hints, `pydantic` | packages; Bean Validation vs pydantic | validated config/schema loader |
+| 7 | Testing: `pytest`, fixtures, parametrize | JUnit 5 | tests for modules 3–6 |
+| 8 | HTTP and async: `httpx`, `async`/`await`, `asyncio.gather`, keys from `.env` | HttpClient, CompletableFuture | concurrent API calls with retries |
+| ★ | Capstone: read `tools/cu.py`, implement `cu stats` with tests | | a real feature in this repo |
+
+Out of scope: web frameworks (FastAPI only later, if Project 1 needs it), data science,
+packaging/publishing, metaclasses, CPython internals.
+
+## Weak spots
+
+## Wins
+
+## Notes
+
+## Labs

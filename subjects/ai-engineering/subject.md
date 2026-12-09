@@ -4,7 +4,7 @@ code: aie
 title: AI engineering with Claude
 status: active
 weight: 3
-started: 2026-12-14
+started: 2026-12-10
 deadline: 2027-09-22
 tags: [prompting, evaluation, models, context, workflows, configuration, governance, python, api, cost, structured-output, tools, mcp, agents, claude-code, evals, security, architecture, operations, retrieval]
 ---

@@ -3,7 +3,7 @@
 > Current focus, deadlines, next steps and parking lot. One page. Updated 2026-12-09.
 
 ## Current focus
-- **AI engineering with Claude** (`subjects/ai-engineering/`), from Mon 2026-12-14.
+- **AI engineering with Claude** (`subjects/ai-engineering/`), from Thu 2026-12-10.
   Five Claude certifications, all Wednesdays 08:00 Warsaw (check-in 07:30):
   - 2027-01-27 Associate (CCAO-F)
   - 2027-04-21 Developer – Foundations (CCDV-F)
@@ -14,8 +14,7 @@
 - **CKAD:** exam 2026-12-09. Its state stays in the Obsidian vault as an archive.
 
 ## Next
-- Krzysztof reviews the AI-engineering roadmap draft; then freeze the baseline and
-  create its topic files.
+- AI-engineering: baseline frozen 2026-12-09; first session Thu 2026-12-10 (see `plans/2026-W50.md`).
 - v1: `cu build` (`views/today.md`, subject pages with Mermaid roadmaps) and
   `cu today` (global queue).
 - v2: `views/dashboard.html`.
@@ -46,3 +45,4 @@ Ideas that came up mid-session. Processed at each weekly review: drop, schedule 
   exam guides (now in `reference/exam-guides/`); Python joins Phase 1. Working system
   from the vault (daily cap, minimum version, weekly review, parking lot, gate) added
   to AGENTS.md; `plans/` added.
+- 2026-12-09 (evening): AI-engineering baseline frozen (42 topics), topic files created; start moved to Thu 2026-12-10 (Krzysztof); Python track planned (8 modules + `cu stats` capstone).
