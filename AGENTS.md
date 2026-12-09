@@ -13,6 +13,37 @@ re-explain general knowledge (no textbook notes on what a Deployment is).
 - Field definitions, grades and scheduling: `tools/schema.md`.
 - The CLI: `python3 tools/cu.py <command>` (called `cu` below; `cu -h` lists commands).
 
+## The working system (carried over from the CKAD months)
+Krzysztof's main obstacle isn't technical: it's a cycle of getting hyped, overcommitting,
+missing a day and quitting. This system exists to break it. Consistency beats intensity;
+the plan adapts to reality, the commitment stays fixed. It carried CKAD prep (Oct–Dec
+2026, most weeks 4/5 or 5/5, exam 2026-12-09) and a marathon before that.
+
+| | |
+|---|---|
+| **Daily budget** | 120–180 min (Krzysztof, 2026-12-09). The upper number is a **hard cap**, not a goal. |
+| **Block A** | Morning, before work: the new topic from the week plan (learn underneath → predict → drill). **Block A done = the day is done.** |
+| **Block B** | Evening or straight after A: reviews from `cu pick` (failed and due drills first), plus a parallel track when the plan has one (e.g. Python). |
+| **Minimum version** | 30 min of Block A still counts as a day done. After a missed day, the next session is the minimum version. |
+| **Weekend** | Sat: optional untimed learning or project block, max 120 min. Sun: rest + weekly review. |
+| **The task** | Already decided in the week plan. Never chosen at the start of a session. |
+
+Rules:
+- **Never miss twice.** No catching up: a missed day is gone, the plan moves.
+- **Track sessions, not feelings.** The metric is days done out of 5.
+- **Extra ideas go to the parking lot** (`status.md`), not into today. Claude says so
+  when a session drifts past the cap; Krzysztof may override, and the override is logged.
+- **Gate for new subjects:** a new subject (or a second block for one) opens only at a
+  weekly review, after 2 consecutive weeks with ≥ 4/5 days done. Planned: Java opens no
+  earlier than the review after the Associate exam (2027-01-27).
+
+### Weekly review (Sunday, ~15 min, with Claude)
+1. Count days done out of 5; read the week's `cu` log (`cu pick --most-failed`, attempts).
+2. Decide what changes. A bad week shrinks the plan; it never adds pressure.
+3. Process the parking lot: each item is dropped, scheduled or kept.
+4. Write next week's plan in `plans/YYYY-Www.md` (ISO week), one concrete task per weekday.
+5. Update `status.md` and add a dated line to its Log.
+
 ## Where the repo is and how to run cu
 - **Claude Code / a terminal on the Mac:** the repo is `/Users/k/career-upgrade`.
   Run `cd /Users/k/career-upgrade && python3 tools/cu.py <command>`.
@@ -95,7 +126,9 @@ Other rules:
 ```
 AGENTS.md              this file: the map and the rules
 CLAUDE.md              imports this file for Claude Code
-status.md              one page: current focus, deadlines, next steps, log
+status.md              one page: current focus, deadlines, next steps, parking lot, log
+plans/YYYY-Www.md      weekly plan (ISO week), written at the Sunday review
+reference/             source material kept as-is (e.g. reference/exam-guides/*.pdf)
 subjects/<subject>/
   subject.md           id, code, goal, deadline, weight, allowed tags
   roadmap.md           frozen baseline path + dated change log

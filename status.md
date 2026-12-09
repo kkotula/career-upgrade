@@ -1,28 +1,39 @@
 # Status
 
-> Current focus, deadlines and next steps. One page. Updated 2026-12-09.
+> Current focus, deadlines, next steps and parking lot. One page. Updated 2026-12-09.
 
 ## Current focus
-- **CKAD exam on 2026-12-09.** CKAD state stays in the Obsidian vault as an
-  archive; nothing migrates into this repo.
-- **Learning system v0 is in place** (`tools/cu.py`, `tools/schema.md`,
-  templates). No subjects yet.
+- **AI engineering with Claude** (`subjects/ai-engineering/`), from Mon 2026-12-14.
+  Five Claude certifications, all Wednesdays 08:00 Warsaw (check-in 07:30):
+  - 2027-01-27 Associate (CCAO-F)
+  - 2027-04-21 Developer – Foundations (CCDV-F)
+  - 2027-05-26 Architect – Foundations (CCAR-F)
+  - 2027-08-18 Developer – Professional (CCDV-P)
+  - 2027-09-22 Architect – Professional (CCAR-P)
+  Phase 1 (to 27 Jan): Associate + Python from zero in parallel.
+- **CKAD:** exam 2026-12-09. Its state stays in the Obsidian vault as an archive.
 
 ## Next
-- Choose the first subjects and agree their baseline roadmaps.
+- Krzysztof reviews the AI-engineering roadmap draft; then freeze the baseline and
+  create its topic files.
 - v1: `cu build` (`views/today.md`, subject pages with Mermaid roadmaps) and
-  `cu today` (global queue: 150 min/day default, reviews ≤ 60 min, ≤ 3 new
-  drills a day).
-- v2: `views/dashboard.html` (activity heatmap, progress vs baseline, pass
-  rates, review-load forecast).
-- Mid-January 2027: build an AI-engineering learning roadmap (multi-agent
-  setups, skills, MCP servers, context engineering, verification, evals) as a
-  new subject.
-- Build a notes-reviewer agent and a show-diff-before-commit skill for this
-  repo (practice for agents and skills).
+  `cu today` (global queue).
+- v2: `views/dashboard.html`.
+- Java review (Java is a must-have): rework the vault's Java concurrency roadmap into a
+  subject; opens through the gate, no earlier than after the Associate exam.
 
 ## Later
-- Java depth (concurrency, JVM internals), system design, Go.
+- Systems performance and distributed systems: roadmaps in the old vault
+  (`Deep dives/Systems performance/`, `System design/`), to be reviewed before migrating.
+- DSA / NeetCode.
+- OS/Linux fundamentals (incl. how processes handle I/O, asked 2026-12-04).
+- Go + Kubernetes/GPU infrastructure; the JVM-diagnostics operator project idea.
+- Notes-reviewer agent and show-diff-before-commit skill for this repo (now a candidate
+  for the AI-engineering Project 1).
+
+## Parking lot
+Ideas that came up mid-session. Processed at each weekly review: drop, schedule or keep.
+- (empty)
 
 ## Log
 - 2026-12-04: repo created; skeleton, conventions and templates set up.
@@ -30,3 +41,8 @@
   built: `cu` CLI, schema, subject/roadmap/topic/drill templates; monthly drill
   logs replaced by `data/log.jsonl`; AGENTS.md rewritten with working
   preferences moved over from the vault.
+- 2026-12-09 (later): Claude certification exams moved to Jan–Sep 2027 (5 in 9 weeks
+  from zero was not realistic). AI-engineering subject drafted from the five official
+  exam guides (now in `reference/exam-guides/`); Python joins Phase 1. Working system
+  from the vault (daily cap, minimum version, weekly review, parking lot, gate) added
+  to AGENTS.md; `plans/` added.
