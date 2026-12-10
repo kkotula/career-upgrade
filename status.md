@@ -11,6 +11,8 @@
   - 2027-08-18 Developer – Professional (CCDV-P)
   - 2027-09-22 Architect – Professional (CCAR-P)
   Phase 1 (to 27 Jan): Associate + Python from zero in parallel.
+- **DSA / NeetCode** (`subjects/dsa/`), from scratch, opened 2026-12-10 for the 2027 job
+  change. December: Block B, Python first, Java on the re-solve (decided 2026-12-10).
 - **CKAD:** exam taken 2026-12-09 (all questions but one attempted); result email due by 2026-12-10 evening. State stays in the Obsidian vault as an archive.
 
 ## Next
@@ -18,13 +20,20 @@
 - v1: `cu build` (`views/today.md`, subject pages with Mermaid roadmaps) and
   `cu today` (global queue).
 - v2: `views/dashboard.html`.
-- Java review (Java is a must-have): rework the vault's Java concurrency roadmap into a
-  subject; opens through the gate, no earlier than after the Associate exam.
+- Subject reviews before opening (all migrated 2026-12-10 from the vault, status `paused`,
+  drills as drafts): `java-concurrency` (must-have), `distributed-systems` (system design for
+  staff interviews), `systems-performance`. First review: end of January.
+  Agreed 2026-12-10: open `distributed-systems` (system design) before `java-concurrency`,
+  pending both reviews.
+- Job: not searching yet (2026-12-10), but wants to be interview-ready if a sensible offer
+  comes along: keep DSA going and open system design early. End-of-January review: revisit,
+  and decide whether the Apr/May Claude exams stay.
 
 ## Later
-- Systems performance and distributed systems: roadmaps in the old vault
-  (`Deep dives/Systems performance/`, `System design/`), to be reviewed before migrating.
-- DSA / NeetCode.
+- Networking plumbing: name-based virtual hosting (Host header, reverse proxies, SNI) and how
+  traffic flows across the Internet end to end (asked 2026-11-19). LikeC4 for architecture docs.
+- Kubernetes on the side: paused (2026-12-10), revisit at the mid-January review. Focus when it
+  returns: containerization underneath, controllers and operators. Not a priority.
 - OS/Linux fundamentals (incl. how processes handle I/O, asked 2026-12-04).
 - Go + Kubernetes/GPU infrastructure; the JVM-diagnostics operator project idea.
 - Notes-reviewer agent and show-diff-before-commit skill for this repo (now a candidate
@@ -47,3 +56,5 @@ Ideas that came up mid-session. Processed at each weekly review: drop, schedule 
   to AGENTS.md; `plans/` added.
 - 2026-12-09 (evening): AI-engineering baseline frozen (42 topics), topic files created; start moved to Thu 2026-12-10 (Krzysztof); Python track planned (8 modules + `cu stats` capstone).
 - 2026-12-09/10: Python module 1a done early (uv, project layout, entry point); repo `.gitignore` got Python entries; drill aie-001 (greeter CLI) started, output not yet matching, to finish in the next chat. CKAD exam taken, result pending.
+- 2026-12-10: Obsidian vault migrated (non-CKAD): java-concurrency (20 stages, 175 drills, 14 lessons), systems-performance (14, 112, 13 lessons), distributed-systems (13, 69, design rubric, combined order) as paused subjects with frozen 2026-10-27 baselines and draft drills; market requirements to `reference/`. DSA subject created from scratch (NeetCode roadmap, 19 topics); no external trackers (repo is the only source of truth). `cu`: draft drills, paused subjects skipped by `pick`.
+- 2026-12-10: decided: NeetCode in Python first, Java on the re-solve; not job-hunting yet but interview-ready is the aim; Kubernetes side sessions paused until a mid-January revisit (containerization, controllers/operators).

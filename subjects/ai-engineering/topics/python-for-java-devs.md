@@ -34,6 +34,10 @@ Commands are given, typed by hand. Reference: the official tutorial (docs.python
 | 8 | HTTP and async: `httpx`, `async`/`await`, `asyncio.gather`, keys from `.env` | HttpClient, CompletableFuture | concurrent API calls with retries |
 | ★ | Capstone: read `tools/cu.py`, implement `cu stats` with tests | | a real feature in this repo |
 
+Change 2026-12-10 (confirmed): modules 2–4 (syntax, collections, classes) are practised through
+NeetCode problems in Python (`subjects/dsa/`, Block B); modules 5–8 (files/JSON, pydantic,
+pytest, HTTP/async) run separately in January, one session a week, before Phase 2.
+
 Out of scope: web frameworks (FastAPI only later, if Project 1 needs it), data science,
 packaging/publishing, metaclasses, CPython internals.
 
