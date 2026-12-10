@@ -2,8 +2,8 @@
 subject: ai-engineering
 phase: 1
 order: 9
-status: not-started
-confidence: 1
+status: learning
+confidence: 2
 origin: baseline
 added: 2026-12-09
 updated: 2026-12-09
@@ -38,8 +38,11 @@ Out of scope: web frameworks (FastAPI only later, if Project 1 needs it), data s
 packaging/publishing, metaclasses, CPython internals.
 
 ## Weak spots
+- 2026-12-09/10: exact output drifts (missing `!`, then the whole `Hello, …!` greeting in aie-001). Read the expected output back before calling a task done.
 
 ## Wins
+- 2026-12-09: module 1a done a day early: uv + Python 3.15 installed, `uv init` packaged layout read (pyproject.toml, .python-version, uv.lock, src/ package, `__init__.py`, `[project.scripts]` entry point), script vs entry point, `.venv` explained.
+- 2026-12-10: argparse parts of aie-001 right first time (positional, `store_true`, `type=int` + default).
 
 ## Notes
 

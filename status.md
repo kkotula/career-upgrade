@@ -11,7 +11,7 @@
   - 2027-08-18 Developer – Professional (CCDV-P)
   - 2027-09-22 Architect – Professional (CCAR-P)
   Phase 1 (to 27 Jan): Associate + Python from zero in parallel.
-- **CKAD:** exam 2026-12-09. Its state stays in the Obsidian vault as an archive.
+- **CKAD:** exam taken 2026-12-09 (all questions but one attempted); result email due by 2026-12-10 evening. State stays in the Obsidian vault as an archive.
 
 ## Next
 - AI-engineering: baseline frozen 2026-12-09; first session Thu 2026-12-10 (see `plans/2026-W50.md`).
@@ -46,3 +46,4 @@ Ideas that came up mid-session. Processed at each weekly review: drop, schedule 
   from the vault (daily cap, minimum version, weekly review, parking lot, gate) added
   to AGENTS.md; `plans/` added.
 - 2026-12-09 (evening): AI-engineering baseline frozen (42 topics), topic files created; start moved to Thu 2026-12-10 (Krzysztof); Python track planned (8 modules + `cu stats` capstone).
+- 2026-12-09/10: Python module 1a done early (uv, project layout, entry point); repo `.gitignore` got Python entries; drill aie-001 (greeter CLI) started, output not yet matching, to finish in the next chat. CKAD exam taken, result pending.

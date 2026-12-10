@@ -1,0 +1,20 @@
+[project]
+name = "2026-12-python-basics"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Krzysztof Kotula", email = "krzysztofkotula@icloud.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+2026-12-python-basics = "_2026_12_python_basics:main"
+
+[tool.uv.build-backend]
+module-name = "_2026_12_python_basics"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
