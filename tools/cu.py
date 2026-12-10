@@ -23,7 +23,7 @@ GRADES = ("fail", "hard", "pass", "easy")
 KINDS = ("build", "fix", "recall", "explain", "code", "design")
 TOPIC_STATUS = ("not-started", "learning", "practising", "solid", "dropped")
 SUBJECT_STATUS = ("active", "paused", "done")
-DRILL_STATUS = ("active", "retired", "draft")  # draft: migrated, not yet polished
+DRILL_STATUS = ("active", "retired", "draft")  # draft: imported, not yet polished
 EVENT_TYPES = ("attempt", "topic", "session")
 INTERVALS = (0, 1, 3, 7, 16, 35, 60)  # days until due, per Leitner box
 MAX_BOX = len(INTERVALS) - 1
@@ -245,6 +245,12 @@ def cmd_log(a):
     r = load()
     if a.drill not in r.drills:
         die(f"unknown drill '{a.drill}'")
+    dstatus = r.drills[a.drill].get("status")
+    if dstatus == "draft":
+        die(f"{a.drill} is a draft: write its Constraints, Done when, Vary it and Claude notes, "
+            f"set 'status: active', then log the attempt")
+    if dstatus == "retired":
+        die(f"{a.drill} is retired; set 'status: active' first if it should be practised again")
     dt = at_or_now(a.at)
     ev = {"ts": stamp(dt), "type": "attempt", "drill": a.drill, "result": a.result, "min": a.min}
     if a.hints:
