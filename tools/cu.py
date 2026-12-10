@@ -23,7 +23,7 @@ GRADES = ("fail", "hard", "pass", "easy")
 KINDS = ("build", "fix", "recall", "explain", "code", "design")
 TOPIC_STATUS = ("not-started", "learning", "practising", "solid", "dropped")
 SUBJECT_STATUS = ("active", "paused", "done")
-DRILL_STATUS = ("active", "retired")
+DRILL_STATUS = ("active", "retired", "draft")  # draft: migrated, not yet polished
 EVENT_TYPES = ("attempt", "topic", "session")
 INTERVALS = (0, 1, 3, 7, 16, 35, 60)  # days until due, per Leitner box
 MAX_BOX = len(INTERVALS) - 1
@@ -331,6 +331,8 @@ def cmd_pick(a):
             continue
         if a.subject and d.get("subject") != a.subject:
             continue
+        if not a.subject and r.subjects.get(d.get("subject"), {}).get("status") != "active":
+            continue
         if a.topic and d.get("topic") != a.topic:
             continue
         if a.kind and d.get("kind") != a.kind:
@@ -481,6 +483,8 @@ def cmd_check(a):
             if tag not in allowed:
                 errs.append(f"{p}: tag '{tag}' not in subjects/{sid}/subject.md tags")
         body = d.get("_body", "")
+        if d.get("status") == "draft":
+            continue
         for sec in DRILL_SECTIONS:
             if not re.search(rf"^{re.escape(sec)}\s*$", body, re.M):
                 errs.append(f"{p}: missing section '{sec}'")

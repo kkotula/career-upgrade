@@ -43,7 +43,7 @@ Create with `cu drill new`; ids are `<code>-NNN`, never reused. Retire (`status:
 | `level` | 1 warm-up · 2 core · 3 exam/interview grade |
 | `tags` | subset of the subject's `tags` |
 | `created` | date |
-| `status` | `active` · `retired` |
+| `status` | `active` · `retired` · `draft` (migrated from the old vault, not polished yet: no Done when / Vary it; `pick` skips it; polish when its stage opens, then set `active`) |
 
 Required body sections: `## Task`, `## Done when`, `## Vary it`. Also used: `## Constraints`, `## Claude notes (spoilers)`.
 
@@ -65,6 +65,8 @@ One JSON object per line, append-only, written only by `cu`.
 | `easy` | well under target; repeating it soon would be a waste |
 
 Claude proposes the grade; Krzysztof confirms.
+
+Drills of a subject whose `status` is not `active` are left out of `cu pick` unless `--subject` names it.
 
 ## Scheduling (Leitner boxes, computed from the log)
 - Boxes 0–6, due after 0 · 1 · 3 · 7 · 16 · 35 · 60 days from the last attempt.
