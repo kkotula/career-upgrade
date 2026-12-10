@@ -26,5 +26,5 @@ random in-place updates vs an append-only log with an in-memory index (a mini Bi
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P5.5, tags B M E, target 40 min, status ⏳.
+- Original id P5.5 (Oct 2026 plan); proof-ladder tags B M E; original target 40 min.
 

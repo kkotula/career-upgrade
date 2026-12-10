@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Load testing and capacity: open vs closed models, coordinated omission, the knee, soak tests
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 31); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 31); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** run load tests that tell the truth, and answer "how much traffic can we take?".

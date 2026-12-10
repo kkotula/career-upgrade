@@ -12,21 +12,24 @@ tags: [build, design, estimate, explain, predict, read, untimed, verify]
 > Many machines: failure, time, replication, consistency, consensus, partitioning, streaming, and system design. Paused: opens through the gate after a review.
 
 - **Goal:** job-change depth for staff-level backend roles (see `reference/market-requirements.md`).
-- **Origin:** planned 2026-10-25/27 in the Obsidian vault as a parked track; migrated 2026-12-10.
+- **Origin:** planned 2026-10-25/27 as a parked track; imported 2026-12-10.
 - **Status:** paused. Before opening: review the roadmap (what stays, what goes, what's missing),
   record decisions under the roadmap's Changes, then polish the first stage's drafts.
 - **Order with the other tracks:** the three-track combined order (phases 1–4, milestones M1–M4)
   lives in `subjects/distributed-systems/roadmap.md` (baseline, "Combined order").
 
-## Drill rules (from the old drill bank)
-
+## Drill rules (from the Oct 2026 plan)
+Tags: **N** estimate · **P** predict · **B** build · **V** verify (checker passes under faults) · **E** explain · **R** read · **D** design.
 - **Estimate and predict in writing first.** In the log line or at the top of the lab's README.
 - Labs run on Maelstrom with faults on (`--nemesis partition`, latency), not only on the happy path.
 - **E** drills: draw the timeline (nodes as columns, time going down), then explain it out loud.
 - **R** drills happen in learning blocks (Wed 45 / Sat 90), never in the morning block.
 - Allowed during labs: the Maelstrom docs, the paper, javadoc. Think out loud before asking for a hint.
+- Translation to the current setup: "the log line" / "the result column" = `cu log --note`; the
+  old fixed slots (Wed 45 / Sat 90 learning blocks, morning block) = the working system in
+  `AGENTS.md`; tag letters are listed as each drill's `tags` (and kept in its Claude notes).
 
-## Design rubric (from the old drill bank)
+## Design rubric (from the Oct 2026 plan)
 Used for every **D** drill and the D12 mocks. Each line 0–2, pass = 14/20 with no zero.
 
 | # | Criterion | 2 means |

@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Overload and resilience: timeouts, retries + jitter, retry storms, circuit breakers, load shedding, metastable failures
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 39); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 39); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** systems that degrade instead of collapsing.

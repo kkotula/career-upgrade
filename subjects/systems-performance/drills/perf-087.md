@@ -26,5 +26,5 @@ one key gets 50% of the traffic. See the hot lock or partition. Fix it two ways.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P11.6, tags R F E, target 25 min, status ⏳.
+- Original id P11.6 (Oct 2026 plan); proof-ladder tags R F E; original target 25 min.
 

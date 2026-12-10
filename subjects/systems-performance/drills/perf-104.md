@@ -26,5 +26,5 @@ Disk full from a deleted-but-open log file (draws on: P5)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id G7, tags G, target untimed, status ⏳.
+- Original id G7 (Oct 2026 plan); proof-ladder tags G; original target untimed.
 

@@ -26,5 +26,5 @@ a multi-threaded streaming sum over a big array. Predict where adding threads st
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P4.7, tags P M E, target 20 min, status ⏳.
+- Original id P4.7 (Oct 2026 plan); proof-ladder tags P M E; original target 20 min.
 

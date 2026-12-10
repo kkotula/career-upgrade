@@ -26,5 +26,5 @@ make your D3 store serve reads from followers. Predict the anomaly, get Maelstro
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X4.2, tags P V E, target 40 min, status ⏳.
+- Original id X4.2 (Oct 2026 plan); proof-ladder tags P V E; original target 40 min.
 

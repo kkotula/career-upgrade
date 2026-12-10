@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Data layer: query plans, indexes, N+1, pool sizing, DB locks, caching, hot keys, batching
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 40); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 40); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** the database is the usual bottleneck. Know how to find and fix it.

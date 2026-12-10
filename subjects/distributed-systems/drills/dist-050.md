@@ -26,5 +26,5 @@ Glomers *totally-available transactions* (read uncommitted, then read committed)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X10.2, tags B V, target 2 sessions, status ⏳.
+- Original id X10.2 (Oct 2026 plan); proof-ladder tags B V; original target 2 sessions.
 

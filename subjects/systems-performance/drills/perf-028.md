@@ -26,5 +26,5 @@ read a 2 GB file twice, time both. Watch `free` (buff/cache). Drop caches and re
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P4.3, tags P R E, target 10 min, status ⏳.
+- Original id P4.3 (Oct 2026 plan); proof-ladder tags P R E; original target 10 min.
 

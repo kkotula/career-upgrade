@@ -26,5 +26,5 @@ a circuit breaker (closed → open → half-open) around a flaky dependency. Lat
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P10.4, tags B M, target 30 min, status ⏳.
+- Original id P10.4 (Oct 2026 plan); proof-ladder tags B M; original target 30 min.
 

@@ -26,5 +26,5 @@ A "harmless" `synchronized` added on a hot path → lock convoy (draws on: Java 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id G9, tags G, target untimed, status ⏳.
+- Original id G9 (Oct 2026 plan); proof-ladder tags G; original target untimed.
 

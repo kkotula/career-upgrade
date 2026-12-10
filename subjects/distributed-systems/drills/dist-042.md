@@ -26,5 +26,5 @@ Bloom filters and one compaction strategy. Measure read and write amplification.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X8.2, tags B M, target 2 sessions, status ⏳.
+- Original id X8.2 (Oct 2026 plan); proof-ladder tags B M; original target 2 sessions.
 

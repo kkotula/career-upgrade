@@ -26,5 +26,5 @@ latency at 50, 80 and 95% of max. Compare with your P2.4 simulation.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P9.3, tags N M E, target 20 min, status ⏳.
+- Original id P9.3 (Oct 2026 plan); proof-ladder tags N M E; original target 20 min.
 

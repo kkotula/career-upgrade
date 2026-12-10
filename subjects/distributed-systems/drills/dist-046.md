@@ -26,5 +26,5 @@ a written runbook for losing a region in your bidder design: detection, routing,
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X9.2, tags E D, target 30 min, status ⏳.
+- Original id X9.2 (Oct 2026 plan); proof-ladder tags E D; original target 30 min.
 

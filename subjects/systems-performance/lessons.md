@@ -1,7 +1,7 @@
 # Performance lessons
-> Untimed theory lessons for this subject (migrated 2026-12-10 from the vault). Topics link here.
+> Untimed theory lessons for this subject (planned Oct 2026). Topic files link here.
 
-Theory for Systems performance roadmap. Same format as Theory lessons: cold questions → teach + predict-then-run experiments → the same questions again → your own note. ✅ when you answer the questions right on a different day.
+Theory for `subjects/systems-performance/roadmap.md`. Same format as lessons (`subjects/java-concurrency/lessons.md`): cold questions → teach + predict-then-run experiments → the same questions again → your own note. ✅ when you answer the questions right on a different day.
 
 | # | Lesson | Stage | Block | Status |
 |---|---|---|---|---|
@@ -193,7 +193,7 @@ Theory for Systems performance roadmap. Same format as Theory lessons: cold ques
 - Memory: the cgroup counts anonymous memory and page cache; going over the limit → OOM kill inside the cgroup (exit 137), not a Java exception.
 - The JVM reads cgroup limits: `availableProcessors()` from the CPU limit (rounded up), the heap from `MaxRAMPercentage` (default 25%). Thread pool sizes and GC threads follow from those.
 - JIT warm-up: a fresh pod is slow for its first seconds; readiness should wait for it.
-- From CKAD: QoS classes set `oom_score_adj` (see Resource requirements (QoS classes)).
+- From CKAD: QoS classes set `oom_score_adj` (see QoS classes).
 
 **Read:** the Linux kernel docs on CFS bandwidth control (`sched-bwc`) and cgroup v2. Gregg ch. 11. Kubernetes docs: *Resource Management for Pods and Containers*.
 

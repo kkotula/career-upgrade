@@ -26,5 +26,5 @@ a cache in front of a slow store, 1 000 clients, a popular key expires. Show the
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X6.3, tags R F V, target 30 min, status ⏳.
+- Original id X6.3 (Oct 2026 plan); proof-ladder tags R F V; original target 30 min.
 

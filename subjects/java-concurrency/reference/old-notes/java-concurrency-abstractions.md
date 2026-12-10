@@ -1,4 +1,4 @@
-> Old notes from the vault (written Jun 2026, not yet understood at the time; corrections in ../../lessons.md, 'Corrections to the existing notes'). Kept as reference.
+> Old notes (written Jun 2026, before the Oct 2026 restart; not fully understood at the time). Corrections: `subjects/java-concurrency/lessons.md`, section "Corrections to the existing notes". Kept as reference.
 
 
 #### lock.lockInterruptibly() vs lock.lock()
@@ -24,7 +24,7 @@ When a thread is interrupted via Thread.interrupt() sets an internal flag, causi
 
 This method generates a hash code based on memory address, ignoring the implementation of the hashCode() of the class. If we have two instances of the same class and they happen to have the same attributes, the method x.hashCode(), being calculated on those same attributes, will return the same value. 
 
-If we wanted to use such class as a Lock and the apply  global concurrency order  rule, we shouldn't use hash of such class due to a conflict of hashes. We should use the memory identity hash instead. 
+If we wanted to use such class as a Lock and the apply global concurrency order (`subjects/java-concurrency/reference/old-notes/concurrency.md` § Consistent global order)  rule, we shouldn't use hash of such class due to a conflict of hashes. We should use the memory identity hash instead. 
 
 #### Compound actions
 Sequences of actions that need to be executed atomically in order to remain thread safe. The operations such as `counter++` or as code below:
@@ -46,10 +46,10 @@ When we call `lock()` on a fair lock, the first thing the code does is to check 
 
 When a thread is in the queue, it becomes `parked`. Java uses the `LockSupport.park()` to tell the OS to stop scheduling this thread until someone explicitly unparks it. 
 
-> [!info]
+> **Note**
 > An unfair lock skips the entire "is there a line" check . It tries to grab the lock immediatelly even if 100 threads are already waiting. With the right timing, it can grab the lock when it is released, making the other 100 threads to continue waiting.
 
-> [!warning]
+> **Warning**
 > In high-performance production systems (like database connection pools), **Non-Fair** locks are usually the default because the performance boost from avoiding unnecessary thread parking/unparking is significant.
 
 | Feature | Fair Lock | Non-Fair Lock (Default) |

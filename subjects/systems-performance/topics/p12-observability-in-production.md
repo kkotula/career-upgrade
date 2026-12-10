@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Observability: metric types, histograms, cardinality, tracing, SLOs, alerts
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 42); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 42); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** see problems before users report them, and find the cause from dashboards and traces.

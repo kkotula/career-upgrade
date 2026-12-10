@@ -12,11 +12,11 @@ updated: 2026-12-10
 > Storage engines: B-tree vs LSM, WAL, columnar (ClickHouse, BigQuery), inverted index, object storage
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 35); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 35); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** know how each store in the offers stores bytes, so you can say why it was picked.
-**Concepts:** B-trees vs LSM trees (memtable, SSTables, compaction, write and read amplification, Bloom filters); the write-ahead log; row vs column storage, compression and vectorised execution (ClickHouse, BigQuery); inverted indexes (Elasticsearch); object storage (S3, MinIO); in-memory + SSD stores (Aerospike); choosing a store from access patterns. Operating them (indexes, pools, query plans) is P11.
+**Concepts:** B-trees vs LSM trees (memtable, SSTables, compaction, write and read amplification, Bloom filters); the write-ahead log; row vs column storage, compression and vectorised execution (ClickHouse, BigQuery); inverted indexes (Elasticsearch); object storage (S3, MinIO); in-memory + SSD stores (Aerospike); choosing a store from access patterns. Operating them (indexes, pools, query plans) is P11 (`subjects/systems-performance/topics/p11-data-layer.md`).
 **Lab:** a tiny LSM key-value store in Java: WAL, memtable, flush to sorted files, Bloom filter, one compaction strategy, crash recovery (reuses your J16.2 journal).
 **Exit check:**
 1. Why are LSM trees fast at writes, and what do they pay on reads?

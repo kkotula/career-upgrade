@@ -26,5 +26,5 @@ the efficiency parts: messages per op and latency targets. Write down your topol
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X3.2, tags N B V, target 2 sessions, status ⏳.
+- Original id X3.2 (Oct 2026 plan); proof-ladder tags N B V; original target 2 sessions.
 

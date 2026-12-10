@@ -26,5 +26,5 @@ a 3-tier chain, each tier retries 3×. Predict the load at the bottom when it sl
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P10.2, tags N R F, target 30 min, status ⏳.
+- Original id P10.2 (Oct 2026 plan); proof-ladder tags N R F; original target 30 min.
 

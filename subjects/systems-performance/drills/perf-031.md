@@ -26,5 +26,5 @@ in a 2 GB VM, a process grows to 3 GB. Watch `vmstat` `si`/`so`, latency and maj
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P4.6, tags R T E, target 20 min, status ⏳.
+- Original id P4.6 (Oct 2026 plan); proof-ladder tags R T E; original target 20 min.
 

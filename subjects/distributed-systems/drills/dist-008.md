@@ -26,5 +26,5 @@ a "charge" endpoint with idempotency keys. The client retries after a timeout at
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X1.3, tags B V E, target 40 min, status ⏳.
+- Original id X1.3 (Oct 2026 plan); proof-ladder tags B V E; original target 40 min.
 

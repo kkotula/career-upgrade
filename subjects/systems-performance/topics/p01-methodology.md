@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Methodology: vocabulary, USE, RED, golden signals, anti-methods, the 60-second checklist
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 4); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 4); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** never start with a random guess again.

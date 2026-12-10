@@ -26,5 +26,5 @@ produce a Java `OutOfMemoryError` (JVM alive) and then an `OOMKilled` (exit 137)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P8.4, tags R E, target 20 min, status ⏳.
+- Original id P8.4 (Oct 2026 plan); proof-ladder tags R E; original target 20 min.
 

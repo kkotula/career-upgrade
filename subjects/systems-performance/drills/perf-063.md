@@ -26,5 +26,5 @@ two pods on one node, one hammering memory bandwidth or disk. Measure the other 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P8.5, tags R M E, target 25 min, status ⏳.
+- Original id P8.5 (Oct 2026 plan); proof-ladder tags R M E; original target 25 min.
 

@@ -26,5 +26,5 @@ send a second request after the p95 delay. Measure p99 and the extra load.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P10.7, tags M E, target 25 min, status ⏳.
+- Original id P10.7 (Oct 2026 plan); proof-ladder tags M E; original target 25 min.
 

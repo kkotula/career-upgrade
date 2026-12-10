@@ -26,5 +26,5 @@ install Maelstrom + Graphviz + gnuplot, run the demo node, open the results and 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X0.1, tags B, target untimed, status ⏳.
+- Original id X0.1 (Oct 2026 plan); proof-ladder tags B; original target untimed.
 

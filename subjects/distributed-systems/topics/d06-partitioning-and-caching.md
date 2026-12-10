@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Partitioning and caching: consistent hashing, rebalancing, hot keys, cache patterns, Aerospike/Memcached
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 34); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 34); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** spread data and load, and survive the key that gets half the traffic.

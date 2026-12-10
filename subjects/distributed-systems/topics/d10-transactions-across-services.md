@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Transactions across services: isolation anomalies, 2PC, sagas, outbox, exactly-once effects, deterministic DBs
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 37); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 37); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** keep data correct when one operation touches many services.

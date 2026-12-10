@@ -26,5 +26,5 @@ one page: happens-before in the JMM (Java S3) vs in Lamport's paper. Same idea, 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X2.4, tags E, target 15 min, status ⏳.
+- Original id X2.4 (Oct 2026 plan); proof-ladder tags E; original target 15 min.
 

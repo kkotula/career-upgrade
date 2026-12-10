@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Final boss: design + prediction vs reality, performance interview, your playbook
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 4, slot 46); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 4, slot 46); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 1. **Prediction vs reality:** design a small system on paper with capacity estimates, a predicted bottleneck and SLOs. Build a minimal version, load-test it, and compare with your predictions.

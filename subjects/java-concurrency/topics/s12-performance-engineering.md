@@ -12,12 +12,12 @@ updated: 2026-12-10
 > Performance engineering: contention, scaling, latency
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 27); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 27); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** make concurrent code faster with evidence, and know when more threads make it slower.
-**Market lens:** RTB House asks for "estimating theoretical capacity to finding production bottlenecks": every benchmark here starts with an estimate written down first (P2 style). 📡💹
-**Lesson:** L10.
+**Market lens:** RTB House asks for "estimating theoretical capacity to finding production bottlenecks": every benchmark here starts with an estimate written down first (P2 (`subjects/systems-performance/topics/p02-numbers-and-queueing.md`) style). 📡💹
+**Lesson:** L10 (`subjects/java-concurrency/lessons.md` § L10).
 **Concepts:** JMH pitfalls, Amdahl's law, Universal Scalability Law, lock striping, contention vs coherence costs, throughput vs latency, percentiles, coordinated omission, the single-writer principle.
 **Exit check:**
 1. Four ways a JMH benchmark lies, and the fix for each.

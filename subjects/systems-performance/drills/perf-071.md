@@ -26,5 +26,5 @@ a load test plan for a lab service: goal, workload model (from P1.6), data size,
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P9.5, tags B, target 25 min, status ⏳.
+- Original id P9.5 (Oct 2026 plan); proof-ladder tags B; original target 25 min.
 

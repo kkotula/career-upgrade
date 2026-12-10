@@ -26,5 +26,5 @@ add a `userId` label. Watch the series count and Prometheus memory. Fix it.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P12.3, tags R F E, target 20 min, status ⏳.
+- Original id P12.3 (Oct 2026 plan); proof-ladder tags R F E; original target 20 min.
 

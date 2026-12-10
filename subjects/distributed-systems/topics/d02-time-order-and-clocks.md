@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Time, order, clocks: skew, Lamport, vector clocks, HLC, leases, fencing
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 8); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 8); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** stop trusting wall clocks, and know what to use instead. This is happens-before again (Java S3), across machines.

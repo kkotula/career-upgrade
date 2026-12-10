@@ -26,5 +26,5 @@ load orders and their items with 1 + N queries vs a join vs a batched `IN`. Add 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P11.2, tags N M F, target 25 min, status ⏳.
+- Original id P11.2 (Oct 2026 plan); proof-ladder tags N M F; original target 25 min.
 

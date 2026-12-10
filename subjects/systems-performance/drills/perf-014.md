@@ -26,5 +26,5 @@ throughput measured at 1–32 threads (from Java J12.2, or given). Fit Amdahl an
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P2.7, tags M E, target 25 min, status ⏳.
+- Original id P2.7 (Oct 2026 plan); proof-ladder tags M E; original target 25 min.
 

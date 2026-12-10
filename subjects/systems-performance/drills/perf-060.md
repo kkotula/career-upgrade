@@ -26,5 +26,5 @@ in k3s, a Java service with 8 busy threads and `limits.cpu: 1`. Predict what hap
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P8.2, tags P R M E, target 30 min, status ⏳.
+- Original id P8.2 (Oct 2026 plan); proof-ladder tags P R M E; original target 30 min.
 

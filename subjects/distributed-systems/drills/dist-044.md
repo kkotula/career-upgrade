@@ -26,5 +26,5 @@ the same 50M-row click table in Postgres and ClickHouse (k3s). Predict the timin
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X8.4, tags P M E, target 45 min, status ⏳.
+- Original id X8.4 (Oct 2026 plan); proof-ladder tags P M E; original target 45 min.
 

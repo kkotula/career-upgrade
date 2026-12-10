@@ -26,5 +26,5 @@ a 64-bit ID (time, node, sequence). Break it by moving the clock backwards. Fix 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X1.2, tags B P F, target 30 min, status ⏳.
+- Original id X1.2 (Oct 2026 plan); proof-ladder tags B P F; original target 30 min.
 

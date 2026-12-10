@@ -26,5 +26,5 @@ Ad click aggregation (Kafka → ClickHouse)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X11.2, tags N D, target —, status ⏳.
+- Original id X11.2 (Oct 2026 plan); proof-ladder tags N D; original target —.
 

@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Consensus: Raft, leader election, leases, ZooKeeper/etcd, Aeron Cluster, KRaft
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 33); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 33); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** implement Raft and know what it costs. The biggest stage.

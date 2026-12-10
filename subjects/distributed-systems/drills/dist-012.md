@@ -26,5 +26,5 @@ add Lamport, then vector clocks to X2.1. Which conflicts can each detect?
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X2.2, tags B E, target 30 min, status ⏳.
+- Original id X2.2 (Oct 2026 plan); proof-ladder tags B E; original target 30 min.
 

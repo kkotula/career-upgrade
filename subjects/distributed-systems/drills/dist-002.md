@@ -26,5 +26,5 @@ a small Java node library: read JSON lines from stdin, `init` handshake, reply w
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X0.2, tags B V, target 45 min, status ⏳.
+- Original id X0.2 (Oct 2026 plan); proof-ladder tags B V; original target 45 min.
 

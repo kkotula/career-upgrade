@@ -26,5 +26,5 @@ put a cache in front of a slow query. Predict effective latency at 80, 90 and 99
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P11.5, tags N M F, target 25 min, status ⏳.
+- Original id P11.5 (Oct 2026 plan); proof-ladder tags N M F; original target 25 min.
 

@@ -12,11 +12,11 @@ updated: 2026-12-10
 > Inter-thread messaging: single writer, SPSC rings, padding, wait strategies, **Disruptor**
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 29); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 29); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** build the queues low-latency systems run on, benchmark them honestly, then use the LMAX Disruptor like its authors.
-**Lesson:** L13.
+**Lesson:** L13 (`subjects/java-concurrency/lessons.md` § L13).
 **Tools:** JMH, HdrHistogram, JCTools, LMAX Disruptor, async-profiler; `taskset` in the Lima VM.
 **Concepts:** the single-writer principle; SPSC/MPSC/MPMC queues; ring buffers with power-of-two masks; sequences, padding, `@Contended`; publication with `setRelease`/`lazySet`; smart batching; wait strategies (blocking, sleeping, yielding, busy-spin) and their CPU vs latency cost; Disruptor: claim → write → publish, consumer dependency graphs; backpressure when the ring is full; thread affinity and core isolation; jitter sources (GC, safepoints, page faults, frequency scaling, SMT siblings, interrupts); the LMAX architecture (journal and replicate in parallel, then business logic on one thread).
 **Gotchas:** two writers on an "SPSC" queue; reading data before its sequence is published; more busy-spinning threads than cores; batching that hides a slow consumer until the ring fills; padding undone by field layout; per-message `nanoTime` overhead in the benchmark.

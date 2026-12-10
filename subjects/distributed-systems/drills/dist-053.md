@@ -26,5 +26,5 @@ coordinator dies after "prepare". Draw it, explain what's stuck and why.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X10.5, tags E, target 15 min, status ⏳.
+- Original id X10.5 (Oct 2026 plan); proof-ladder tags E; original target 15 min.
 

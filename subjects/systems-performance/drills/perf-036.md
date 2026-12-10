@@ -26,5 +26,5 @@ read `iostat -xz 1` during the P5.1 runs: `r/s`, `rkB/s`, `r_await`, `aqu-sz`, `
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P5.3, tags T E, target 15 min, status ⏳.
+- Original id P5.3 (Oct 2026 plan); proof-ladder tags T E; original target 15 min.
 

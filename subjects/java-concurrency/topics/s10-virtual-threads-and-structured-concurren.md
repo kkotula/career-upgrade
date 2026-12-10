@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Virtual threads, scoped values, structured concurrency
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 22); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 22); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** know when virtual threads help, when they don't, and how to debug them.

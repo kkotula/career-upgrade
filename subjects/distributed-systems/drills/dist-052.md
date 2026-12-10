@@ -26,5 +26,5 @@ write + publish without an outbox (show the lost event), then with one.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X10.4, tags R F V, target 40 min, status ⏳.
+- Original id X10.4 (Oct 2026 plan); proof-ladder tags R F V; original target 40 min.
 

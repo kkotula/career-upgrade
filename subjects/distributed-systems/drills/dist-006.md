@@ -26,5 +26,5 @@ Glomers *unique IDs* under partitions. Then predict: does your scheme survive a 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X1.1, tags B V P, target 30 min, status ⏳.
+- Original id X1.1 (Oct 2026 plan); proof-ladder tags B V P; original target 30 min.
 

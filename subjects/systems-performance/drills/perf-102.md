@@ -26,5 +26,5 @@ A blocking call added on the common pool / event loop (draws on: Java S9, P3 off
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id G5, tags G, target untimed, status ⏳.
+- Original id G5 (Oct 2026 plan); proof-ladder tags G; original target untimed.
 

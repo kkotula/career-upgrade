@@ -26,5 +26,5 @@ RTB House scale (20M req/s, 90 countries). Bandwidth, machines, daily log volume
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X0.4, tags N, target 15 min, status ⏳.
+- Original id X0.4 (Oct 2026 plan); proof-ladder tags N; original target 15 min.
 

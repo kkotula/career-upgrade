@@ -26,5 +26,5 @@ OpenTelemetry Java agent on a 3-service chain. In a slow trace, find the critica
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P12.4, tags T F V, target 30 min, status ⏳.
+- Original id P12.4 (Oct 2026 plan); proof-ladder tags T F V; original target 30 min.
 

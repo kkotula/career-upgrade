@@ -26,5 +26,5 @@ write 1 GB without `fsync`: fast. Then `sync`: predict how long. Watch `Dirty` i
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P5.4, tags P E, target 10 min, status ⏳.
+- Original id P5.4 (Oct 2026 plan); proof-ladder tags P E; original target 10 min.
 

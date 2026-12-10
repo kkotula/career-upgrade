@@ -26,5 +26,5 @@ a Zipf workload on X6.1. Find the hot key, try key splitting and read replicas, 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X6.2, tags B M E, target 40 min, status ⏳.
+- Original id X6.2 (Oct 2026 plan); proof-ladder tags B M E; original target 40 min.
 

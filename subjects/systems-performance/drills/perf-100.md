@@ -26,5 +26,5 @@ A dependency slows → retry storm (draws on: P10)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id G3, tags G, target untimed, status ⏳.
+- Original id G3 (Oct 2026 plan); proof-ladder tags G; original target untimed.
 

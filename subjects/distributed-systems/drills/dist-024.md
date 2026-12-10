@@ -26,5 +26,5 @@ list the data in a bidder and the guarantee each item needs. Defend it.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X4.4, tags E D, target 15 min, status ⏳.
+- Original id X4.4 (Oct 2026 plan); proof-ladder tags E D; original target 15 min.
 

@@ -26,5 +26,5 @@ a service at 2× its capacity. Without shedding, goodput collapses. Add a queue 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P10.5, tags P M E, target 30 min, status ⏳.
+- Original id P10.5 (Oct 2026 plan); proof-ladder tags P M E; original target 30 min.
 

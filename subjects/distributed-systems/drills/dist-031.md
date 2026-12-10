@@ -26,5 +26,5 @@ consistent hashing with virtual nodes. Add and remove nodes, measure keys moved 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X6.1, tags P B M, target 40 min, status ⏳.
+- Original id X6.1 (Oct 2026 plan); proof-ladder tags P B M; original target 40 min.
 

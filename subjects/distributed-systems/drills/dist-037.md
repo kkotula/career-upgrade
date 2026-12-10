@@ -26,5 +26,5 @@ Kafka on k3s, a producer counting what it sent, a consumer counting what it got.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X7.2, tags P R E, target 45 min, status ⏳.
+- Original id X7.2 (Oct 2026 plan); proof-ladder tags P R E; original target 45 min.
 

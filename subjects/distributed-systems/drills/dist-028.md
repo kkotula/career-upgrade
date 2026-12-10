@@ -26,5 +26,5 @@ a linearizable KV on top (`lin-kv` workload). Reads through the log first, then 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X5.3, tags B V, target 2 sessions, status ⏳.
+- Original id X5.3 (Oct 2026 plan); proof-ladder tags B V; original target 2 sessions.
 

@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Numbers and queueing: latency numbers, napkin maths, Little's law, utilization vs latency, percentiles, fan-out, USL
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 5); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 5); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** estimate first, measure second. Understand why latency explodes.

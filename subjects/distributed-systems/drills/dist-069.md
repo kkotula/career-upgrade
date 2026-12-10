@@ -26,5 +26,5 @@ legacy: X12.4
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X12.4, tags -, target 2 sessions, status ⏳.
+- Original id X12.4 (Oct 2026 plan); proof-ladder tags -; original target 2 sessions.
 

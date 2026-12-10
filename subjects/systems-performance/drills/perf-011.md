@@ -26,5 +26,5 @@ write an M/M/1 queue simulator (random arrivals and service times). Run at 50, 7
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P2.4, tags N R, target 25 min, status ⏳.
+- Original id P2.4 (Oct 2026 plan); proof-ladder tags N R; original target 25 min.
 

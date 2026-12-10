@@ -26,5 +26,5 @@ the extended paper (figure 2 by heart), with the Raft visualisation. 5 questions
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X5.R, tags R, target Sat 90, status ⏳.
+- Original id X5.R (Oct 2026 plan); proof-ladder tags R; original target Sat 90.
 

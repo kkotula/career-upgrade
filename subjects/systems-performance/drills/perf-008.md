@@ -26,5 +26,5 @@ from memory: L1, L2, L3 hit, RAM access, uncontended mutex, syscall, context swi
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P2.1, tags N M, target 10 min, status ⏳.
+- Original id P2.1 (Oct 2026 plan); proof-ladder tags N M; original target 10 min.
 

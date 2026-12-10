@@ -12,11 +12,11 @@ updated: 2026-12-10
 > Monitors: `synchronized`, `wait`/`notify`, deadlock and how to detect it
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 9); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 9); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** build coordination from the raw primitives, then break it.
-**Lesson:** L5.
+**Lesson:** L5 (`subjects/java-concurrency/lessons.md` § L5).
 **Concepts:** reentrancy, intrinsic locks, guarded blocks, `wait`/`notify`/`notifyAll`, condition predicates, deadlock, lock ordering, open calls, livelock, starvation.
 **Gotchas:** `if` instead of `while` around `wait()`; `notify()` waking the wrong thread (lost wakeup); `wait()` without holding the lock; `sleep()` inside `synchronized` (keeps the lock); calling an unknown callback while holding a lock; lock ordering by `hashCode()`.
 **Exit check:**

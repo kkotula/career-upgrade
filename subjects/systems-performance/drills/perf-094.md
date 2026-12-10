@@ -26,5 +26,5 @@ SLIs and SLOs for the lab service, an error budget, a multi-window burn-rate ale
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P12.5, tags B E, target 25 min, status ⏳.
+- Original id P12.5 (Oct 2026 plan); proof-ladder tags B E; original target 25 min.
 

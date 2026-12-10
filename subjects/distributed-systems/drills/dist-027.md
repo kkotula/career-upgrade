@@ -26,5 +26,5 @@ log replication and the commit index. Predict a conflict after a leader change; 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X5.2, tags B V P, target 2 sessions, status ⏳.
+- Original id X5.2 (Oct 2026 plan); proof-ladder tags B V P; original target 2 sessions.
 

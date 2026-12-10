@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Containers: cgroups v2, CPU throttling, memory limits, the JVM in a pod, noisy neighbours, warm-up
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 38); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 38); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** know what Kubernetes resource settings do to latency, and what the JVM sees inside a pod.

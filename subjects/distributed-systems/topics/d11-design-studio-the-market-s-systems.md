@@ -12,11 +12,11 @@ updated: 2026-12-10
 > Design studio: RTB, exchange, ad analytics, market data, plus the classics
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 18); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 18); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** design the systems from the offers, timed, with numbers. 8 sessions = about 12 designs.
-**Format:** 45 min, Claude as the interviewer, graded with the rubric. Each design ends with a one-page note in `System design/designs/`.
+**Format:** 45 min, Claude as the interviewer, graded with the rubric (`subjects/distributed-systems/subject.md` § Design rubric). Each design ends with a one-page note in `subjects/distributed-systems/labs/`.
 **The list** (order decided at the time; 📡💹 first):
 1. RTB bidder (DSP) at 1M bid requests/s in 3 regions, 50 ms budget 📡
 2. Ad impression and click aggregation (Kafka → ClickHouse), counts users can bill on 📡

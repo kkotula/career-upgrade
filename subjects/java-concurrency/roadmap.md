@@ -1,5 +1,5 @@
 # Java concurrency: roadmap
-> Baseline frozen 2026-10-27 (the Obsidian-vault plan, migrated 2026-12-10 unchanged). 20 stages; review pending before the subject opens.
+> Baseline frozen 2026-10-27 (the plan as written 25–27 Oct 2026, imported 2026-12-10). 20 stages; review pending before the subject opens.
 
 The stage topics are in `topics/` (id = stage, e.g. `s00-harness-and-tools`); drills in `drills/` (status `draft` until their stage opens).
 
@@ -7,20 +7,20 @@ The stage topics are in `topics/` (id = stage, e.g. `s00-harness-and-tools`); dr
 
 ## Java concurrency: zero to hero
 
-> [!warning] Parked track
-> Written 25 Oct 2026. This file does **not** open the gate in AGENTS (Gate for parked tracks). Java sessions start only at a weekly review where the gate opens (≥ 4/5 for two weeks in a row; the earliest possible is the 8 Nov review), and CKAD stays the main block until the exam. Until then this is the map, not the work.
+> **Warning: Parked track**
+> Written 25 Oct 2026. This file does **not** open the gate in `AGENTS.md` § Gate for new subjects. Java sessions start only at a weekly review where the gate opens (≥ 4/5 for two weeks in a row; the earliest possible is the 8 Nov review), and CKAD stays the main block until the exam. Until then this is the map, not the work.
 
 Files for this track:
 - **Roadmap** (this file): the stages, the rules, the progress map
-- Drill bank: every drill, with target times and results
-- Theory lessons: the untimed lessons (memory model, hardware, locks, GC…)
+- Drill bank (`subjects/java-concurrency/drills/`): every drill, with target times and results
+- lessons (`subjects/java-concurrency/lessons.md`): the untimed lessons (memory model, hardware, locks, GC…)
 - Weak spots: mistakes that keep coming back
-- Companion tracks: Systems performance roadmap (OS, network, containers, load testing, production) and Distributed systems roadmap (many machines, system design). The order of all three lives in Distributed systems roadmap (Combined order (all three tracks))
-- Why the market cares: Market requirements (27 Oct)
-- Old notes, kept as reference: Concurrency, Java Concurrency Abstractions, Java Memory Model. They'll be rewritten in your own words at the end (drill J19.3). Some corrections are already listed in Theory lessons (Corrections to the existing notes)
+- Companion tracks: `subjects/systems-performance/roadmap.md` (OS, network, containers, load testing, production) and `subjects/distributed-systems/roadmap.md` (many machines, system design). The order of all three lives in `subjects/distributed-systems/roadmap.md` § Combined order (all three tracks)
+- Why the market cares: `reference/market-requirements.md` (27 Oct)
+- Old notes, kept as reference: `subjects/java-concurrency/reference/old-notes/concurrency.md`, `subjects/java-concurrency/reference/old-notes/java-concurrency-abstractions.md`, `subjects/java-concurrency/reference/old-notes/java-memory-model.md`. They'll be rewritten in your own words at the end (drill J19.3). Some corrections are already listed in lessons (`subjects/java-concurrency/lessons.md` § Corrections to the existing notes)
 
 ### How this track works
-Same system as CKAD: the task is decided before the session, every drill has a target time, and one line goes into Log.
+Same system as CKAD: the task is decided before the session, every drill has a target time, and one line goes into the log (`data/log.jsonl`).
 One big difference: in CKAD the bottleneck is **speed**. Here it's **understanding**. A concurrency bug can pass every test and still be there. So a drill isn't done when the code runs. It's done when you can predict it, reproduce it, explain it and prove the fix.
 
 #### The proof ladder
@@ -43,15 +43,15 @@ A concept gets ✅ only after all three, on **two different days**:
 2. a **B** or **F** drill clean within the target,
 3. an **E** out loud, without notes, that Claude can't poke a hole in.
 
-Same idea as Weak spots in CKAD: an item leaves the list after 2 clean reps on different days.
+Same idea as Weak spots (in each topic file) in CKAD: an item leaves the list after 2 clean reps on different days.
 
 #### Session format
 Same block as CKAD: 2 × 25 min, hard stop, 1 pomodoro is the minimum.
-1. **Warm-up, 10 min:** type one idiom from #Idioms to type from memory in vim, from memory. Run it with `java X.java`.
+1. **Warm-up, 10 min:** type one idiom from `subjects/java-concurrency/roadmap.md` § Idioms to type from memory in vim, from memory. Run it with `java X.java`.
 2. **Refresh rep, ~5 min:** an older drill, or one explain question from an earlier exit check (Claude asks, you answer out loud).
 3. **The day's drill, timed.** Allowed: javadoc, the JLS, `--help` of the tools. Not allowed: Google, Stack Overflow, AI. Think out loud before asking for a hint.
 
-**Learning blocks** (untimed, understanding first) take the lessons from Theory lessons.
+**Learning blocks** (untimed, understanding first) take the lessons from lessons (`subjects/java-concurrency/lessons.md`).
 **Every stage** ends with a capstone and an **exit check**. The next stage opens after the exit check.
 
 ##### Rules for predict drills
@@ -61,7 +61,7 @@ Same block as CKAD: 2 × 25 min, hard stop, 1 pomodoro is the minimum.
 - Your Mac is **Apple Silicon (ARM)**. ARM reorders more than x86, so some bugs show up here that a laptop with Intel would hide. That's good for learning. Write down which machine a result came from.
 
 ### Market lens
-Added 27 Oct from real offers (RTB House, trading roles at banks, London low-latency shops). Full analysis: Market requirements.
+Added 27 Oct from real offers (RTB House, trading roles at banks, London low-latency shops). Full analysis: `reference/market-requirements.md`.
 Until then this track was generic concurrency. The offers show what concurrency **means at work**: a hot path measured in microseconds (💹 trading) or 20M requests/s across many machines (📡 AdTech). Two changes follow:
 1. **Five new stages, S13–S17** (Level 6 below): Collections internals, allocation/GC/JIT for latency, inter-thread messaging (Disruptor), off-heap and low-latency I/O, and two domain capstones (an exchange and a bidder). The old S13/S14 are now **S18/S19**.
 2. **A "Market lens" line** in the existing stages, saying what the offers ask for there.
@@ -74,7 +74,7 @@ Until then this track was generic concurrency. The offers show what concurrency 
 | "Java standard library breadth **and internals**", "Java Collections framework" | **S13** |
 | "Zero-GC / low-allocation design", "JVM tuning and GC" | **S14** |
 | LMAX Disruptor, JCTools, "event-driven", "single writer" | S6, **S15** |
-| Chronicle, Aeron, off-heap, memory-mapped files, TCP/UDP | **S16** (+ P6) |
+| Chronicle, Aeron, off-heap, memory-mapped files, TCP/UDP | **S16** (+ P6 (`subjects/systems-performance/topics/p06-network-and-i-o-models.md`)) |
 | "Diagnosing production performance issues measured in microseconds" | S11, S12, S14 |
 | "Order management / routing", "estimating theoretical capacity" | **S17** |
 | Verbal algorithms + live coding | S13, S19 (+ DSA track) |
@@ -121,7 +121,7 @@ flowchart TD
 ### Stages at a glance
 Sessions = one 2 × 25-min block. Estimates, not promises.
 
-★ = interview core (see #Market lens). 💹 = trading asks for it, 📡 = AdTech/scale asks for it.
+★ = interview core (see `subjects/java-concurrency/roadmap.md` § Market lens). 💹 = trading asks for it, 📡 = AdTech/scale asks for it.
 
 | Stage | Focus | Lesson | Tool of the stage | Sessions | Status | Exit check |
 |---|---|---|---|---|---|---|
@@ -151,7 +151,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 - **As the second block** (after the gate opens, CKAD still first): ~2 sessions a week → about a year. Fine. There's no deadline on this track.
 - **As the main track** (after the CKAD exam, ~Feb 2027): 4 of 5 mornings → about 27 weeks, plus one lesson a week in the learning blocks.
 - **★ core only** (S0–S8, S11–S13, S17, S19): ~67 sessions, about 17 weeks as the main track.
-- With the companion tracks, the whole path is much bigger. The combined order, milestones and an honest size live in Distributed systems roadmap (Combined order (all three tracks)).
+- With the companion tracks, the whole path is much bigger. The combined order, milestones and an honest size live in `subjects/distributed-systems/roadmap.md` § Combined order (all three tracks).
 - Weekly review rule still applies: a bad week shrinks the plan. Never "catch up".
 
 ### The stages
@@ -160,7 +160,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 **Goal:** run any drill in under a minute: a single file, a jcstress test or a JMH benchmark.
 - JDK **25 (LTS)** or newer via SDKMAN (`sdk install java 25-tem`). Check `java -version`.
 - Single-file programs: `java Drill.java` (no `javac`, no build tool). Most drills use this.
-- Two small Maven projects from archetypes: **jcstress** (concurrency tests) and **JMH** (benchmarks). Kept in a separate repo, not in the vault (see #Open questions).
+- Two small Maven projects from archetypes: **jcstress** (concurrency tests) and **JMH** (benchmarks). Kept in a separate repo, not in this repo (see `subjects/java-concurrency/roadmap.md` § Open questions).
 - `Repeat` helper: runs a racy snippet N times and counts each distinct outcome.
 - First look at a running JVM: `jps -l`, `jcmd <pid> help`, `jcmd <pid> Thread.print`.
 
@@ -177,7 +177,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S2 · Shared state breaks
 **Goal:** see each class of bug happen with your own eyes, and name it.
-**Lesson:** L1.
+**Lesson:** L1 (`subjects/java-concurrency/lessons.md` § L1).
 **Concepts:** race condition vs data race, read-modify-write, check-then-act, compound actions, visibility, confinement, the first look at `synchronized` and `volatile`, `this` escaping a constructor.
 **Gotchas:** `count++` "looks atomic"; locking on a new object, a boxed `Integer` or a different instance; `volatile` doesn't make `++` atomic; a `println` that makes the bug disappear; check-then-act on a synchronized collection; iterating a synchronized list without holding its lock; broken double-checked locking.
 **Exit check:**
@@ -190,7 +190,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 #### S3 · Hardware and the Java Memory Model
 **Goal:** the theory block. Replace "flush to main memory" with happens-before, backed by experiments on your own CPU.
 **Market lens:** trading servers are x86 Linux; your Mac is ARM. Interviewers expect you to know which reorderings x86 still allows (store→load, J3.3) and why `volatile` writes cost more there. 💹
-**Lessons:** L2 (caches, store buffers, barriers), L3 (happens-before), L4 (safe publication).
+**Lessons:** L2 (`subjects/java-concurrency/lessons.md` § L2) (caches, store buffers, barriers), L3 (`subjects/java-concurrency/lessons.md` § L3) (happens-before), L4 (`subjects/java-concurrency/lessons.md` § L4) (safe publication).
 **Tool:** jcstress. It runs tiny tests millions of times and lists every outcome it saw, with counts.
 **Concepts:** cache lines, MESI, store buffers, memory barriers, x86-TSO vs ARM, program order, synchronization order, happens-before rules, data race (JLS definition), DRF-SC, `final` field semantics, safe publication idioms, class initialization.
 **Gotchas:** writer synchronized but reader not; `volatile` on the wrong field; partially constructed objects; `long`/`double` tearing (allowed by the spec); assuming the order you see on x86 holds on ARM.
@@ -203,7 +203,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S4 · Monitors, wait/notify, deadlock
 **Goal:** build coordination from the raw primitives, then break it.
-**Lesson:** L5.
+**Lesson:** L5 (`subjects/java-concurrency/lessons.md` § L5).
 **Concepts:** reentrancy, intrinsic locks, guarded blocks, `wait`/`notify`/`notifyAll`, condition predicates, deadlock, lock ordering, open calls, livelock, starvation.
 **Gotchas:** `if` instead of `while` around `wait()`; `notify()` waking the wrong thread (lost wakeup); `wait()` without holding the lock; `sleep()` inside `synchronized` (keeps the lock); calling an unknown callback while holding a lock; lock ordering by `hashCode()`.
 **Exit check:**
@@ -229,7 +229,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 #### S6 · Atomics, CAS, lock-free
 **Goal:** understand what's under every lock-free structure, and measure it.
 **Market lens:** this is the foundation of the Disruptor (S15): sequences are padded `long`s published with release semantics. Treat false sharing and `setRelease`/`getAcquire` as **must know**, not optional. 💹📡
-**Lesson:** L6.
+**Lesson:** L6 (`subjects/java-concurrency/lessons.md` § L6).
 **Tool:** JMH (first benchmarks), JOL (field layout).
 **Concepts:** CAS loops, `AtomicInteger`/`Long`/`Reference`, `updateAndGet` re-running, `LongAdder` striping, ABA and `AtomicStampedReference`, a Treiber stack, false sharing and `@Contended`, `VarHandle` access modes (plain, opaque, acquire/release, volatile), spin locks, `Thread.onSpinWait()`.
 **Gotchas:** side effects inside `updateAndGet`; check-then-act across two atomics; `AtomicLong` as a hot counter under contention; two hot fields in the same cache line; acquire/release where a full fence is needed.
@@ -242,8 +242,8 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S7 · Executors and thread pools
 **Goal:** run work on pools without leaks, silent failures or deadlocks.
-**Market lens:** RTB-style services are pools behind a hard deadline. Size pools with Little's law and reject early instead of queueing past the deadline (pairs with P10). 📡
-**Lesson:** L7.
+**Market lens:** RTB-style services are pools behind a hard deadline. Size pools with Little's law and reject early instead of queueing past the deadline (pairs with P10 (`subjects/systems-performance/topics/p10-overload-and-resilience.md`)). 📡
+**Lesson:** L7 (`subjects/java-concurrency/lessons.md` § L7).
 **Concepts:** `ExecutorService`, `ThreadPoolExecutor` parameters and its growth rule, rejection policies, `ScheduledExecutorService`, `Future`, cancellation, `shutdown` vs `shutdownNow`, thread factories, pool sizing, backpressure, `ThreadLocal` in pools.
 **Gotchas:** forgetting `shutdown()` (JVM never exits); exceptions vanishing inside `submit()`; a scheduled task that throws once and never runs again; `max` threads never created because the queue is unbounded; a task waiting on another task in the same small pool (thread-starvation deadlock); `ThreadLocal` values leaking between requests; unbounded queue → OOM.
 **Exit check:**
@@ -267,7 +267,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S9 · CompletableFuture, ForkJoin, parallel streams
 **Goal:** compose async work with correct threading, errors and timeouts.
-**Lesson:** L8, first half (work stealing).
+**Lesson:** L8 (`subjects/java-concurrency/lessons.md` § L8), first half (work stealing).
 **Tool:** async-profiler in `wall` mode (where threads spend time, including waiting).
 **Concepts:** `supplyAsync`, `thenApply`/`thenCompose`/`thenCombine`, `*Async` variants, `exceptionally`/`handle`/`whenComplete`, `allOf`/`anyOf`, `orTimeout`/`completeOnTimeout`, the common pool, `RecursiveTask`, work stealing, parallel streams.
 **Gotchas:** blocking calls on the common pool; `thenApply` running on an unexpected thread; `CompletableFuture<CompletableFuture<T>>`; an exception nobody handles (silently lost); `cancel(true)` doesn't interrupt; side effects in parallel streams; `parallel()` on small data.
@@ -295,7 +295,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 #### S11 · Diagnostics: seeing inside the JVM
 **Goal:** diagnose a misbehaving concurrent program using only tools, no guessing.
 **Market lens:** "support production issues… measured in microseconds". Add jHiccup and JFR in continuous mode to your toolbox: production profiling must be cheap enough to leave on. 💹📡
-**Lesson:** L9.
+**Lesson:** L9 (`subjects/java-concurrency/lessons.md` § L9).
 **Tools:** thread dumps, `jcmd`, JFR + JMC, async-profiler (cpu, alloc, lock, wall), heap dumps + Eclipse MAT, GC logs (`-Xlog:gc*`), JOL.
 **Concepts:** reading dumps (deadlock, lock convoy, pool starvation), contention profiles, flame graphs, safepoints and safepoint bias, heap histogram, dominator tree, GC roots, STW pauses, TLABs, escape analysis.
 **Exit check:**
@@ -307,8 +307,8 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S12 · Performance engineering
 **Goal:** make concurrent code faster with evidence, and know when more threads make it slower.
-**Market lens:** RTB House asks for "estimating theoretical capacity to finding production bottlenecks": every benchmark here starts with an estimate written down first (P2 style). 📡💹
-**Lesson:** L10.
+**Market lens:** RTB House asks for "estimating theoretical capacity to finding production bottlenecks": every benchmark here starts with an estimate written down first (P2 (`subjects/systems-performance/topics/p02-numbers-and-queueing.md`) style). 📡💹
+**Lesson:** L10 (`subjects/java-concurrency/lessons.md` § L10).
 **Concepts:** JMH pitfalls, Amdahl's law, Universal Scalability Law, lock striping, contention vs coherence costs, throughput vs latency, percentiles, coordinated omission, the single-writer principle.
 **Exit check:**
 1. Four ways a JMH benchmark lies, and the fix for each.
@@ -319,7 +319,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S13 · Collections and JDK internals ★
 **Goal:** answer "how does it work inside?" for every collection you use, and pick by cost, not habit. Added 27 Oct: the trading offers ask for "the Java standard library, breadth **and internals**" and "the Java Collections framework" by name.
-**Lesson:** L11.
+**Lesson:** L11 (`subjects/java-concurrency/lessons.md` § L11).
 **Tool:** JOL (object layout and footprint), JMH.
 **Concepts:** `ArrayList` growth and `System.arraycopy`; `HashMap` inside (power-of-two table, hash spreading, load factor, resize, treeification); the `equals`/`hashCode`/`compareTo` contracts; `LinkedHashMap` access order (LRU); `TreeMap` as a red-black tree and `NavigableMap` (`floorKey`, `ceilingEntry`: an order book's price levels); `PriorityQueue` as a binary heap; `ArrayDeque` vs `LinkedList`; `ConcurrentHashMap` inside (CAS into an empty bin, a lock on the bin's first node, cooperative resize, `CounterCell`s); object headers and boxing (and JDK 25's compact object headers, JEP 519); primitive collections (fastutil, Agrona, Eclipse Collections); why Big-O hides cache misses.
 **Gotchas:** a mutable key; `hashCode` without `equals`; a comparator inconsistent with `equals`; `Integer ==`; `LinkedList` as a "fast" queue; `Map<Long, X>` on a hot path; `Arrays.asList` is fixed-size; `ConcurrentModificationException` in a single thread.
@@ -332,7 +332,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S14 · Allocation, GC and JIT for latency 💹
 **Goal:** a hot path that allocates nothing in steady state, proven; a GC choice you can defend for a latency target; no surprises from the JIT.
-**Lesson:** L12.
+**Lesson:** L12 (`subjects/java-concurrency/lessons.md` § L12).
 **Tools:** async-profiler (`-e alloc`), JMH `-prof gc`, JFR allocation events, `-Xlog:gc*`, `-Xlog:safepoint`, `-XX:+PrintCompilation`, Epsilon GC, jHiccup, HdrHistogram.
 **Concepts:** allocation rate drives GC frequency; TLABs; escape analysis and when it fails; reuse vs pools vs flyweights; `long` fixed-point money; hidden allocations (boxing, lambdas capturing state, iterators, varargs, string concatenation, logging); GCs for latency: G1 pause goals, generational ZGC, generational Shenandoah (final in JDK 25), Epsilon as a "zero garbage" proof; safepoints and time-to-safepoint; the JIT: tiers, OSR, inlining, deoptimization, megamorphic calls; warm-up and JDK 24–25's AOT cache (JEP 483, 514, 515); `AlwaysPreTouch`, large pages.
 **Gotchas:** a "garbage-free" path that allocates in the logger; boxing in generics; streams and `Optional` on the hot path; slow first calls; a deopt storm after a rare branch; `currentTimeMillis` for latency.
@@ -345,7 +345,7 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S15 · Inter-thread messaging: mechanical sympathy 💹📡
 **Goal:** build the queues low-latency systems run on, benchmark them honestly, then use the LMAX Disruptor like its authors.
-**Lesson:** L13.
+**Lesson:** L13 (`subjects/java-concurrency/lessons.md` § L13).
 **Tools:** JMH, HdrHistogram, JCTools, LMAX Disruptor, async-profiler; `taskset` in the Lima VM.
 **Concepts:** the single-writer principle; SPSC/MPSC/MPMC queues; ring buffers with power-of-two masks; sequences, padding, `@Contended`; publication with `setRelease`/`lazySet`; smart batching; wait strategies (blocking, sleeping, yielding, busy-spin) and their CPU vs latency cost; Disruptor: claim → write → publish, consumer dependency graphs; backpressure when the ring is full; thread affinity and core isolation; jitter sources (GC, safepoints, page faults, frequency scaling, SMT siblings, interrupts); the LMAX architecture (journal and replicate in parallel, then business logic on one thread).
 **Gotchas:** two writers on an "SPSC" queue; reading data before its sequence is published; more busy-spinning threads than cores; batching that hides a slow consumer until the ring fills; padding undone by field layout; per-message `nanoTime` overhead in the benchmark.
@@ -358,38 +358,38 @@ Sessions = one 2 × 25-min block. Estimates, not promises.
 
 #### S16 · Off-heap, journals and low-latency I/O 💹📡
 **Goal:** move bytes without garbage: in memory, to disk and over the network.
-**Lesson:** L14. The OS side is P6.
+**Lesson:** L14 (`subjects/java-concurrency/lessons.md` § L14). The OS side is P6 (`subjects/systems-performance/topics/p06-network-and-i-o-models.md`).
 **Tools:** JMH, async-profiler, Netty, Aeron, SBE, Chronicle Queue, `ss`/`tcpdump`.
-**Concepts:** heap vs direct `ByteBuffer`; the FFM API (`MemorySegment`, `Arena`); memory-mapped files and `force()`; flyweights over buffers; binary encodings (SBE vs protobuf vs JSON); append-only journals and replay; NIO `Selector` and the reactor pattern; Netty's event loop, pipeline and pooled `ByteBuf`; `TCP_NODELAY`, socket buffers; UDP unicast vs multicast; Aeron publications, subscriptions, IPC vs UDP, Archive (record/replay) and Cluster (Raft, a teaser for D5); FIX (session vs application layer, QuickFIX/J) and kernel bypass, as awareness only.
+**Concepts:** heap vs direct `ByteBuffer`; the FFM API (`MemorySegment`, `Arena`); memory-mapped files and `force()`; flyweights over buffers; binary encodings (SBE vs protobuf vs JSON); append-only journals and replay; NIO `Selector` and the reactor pattern; Netty's event loop, pipeline and pooled `ByteBuf`; `TCP_NODELAY`, socket buffers; UDP unicast vs multicast; Aeron publications, subscriptions, IPC vs UDP, Archive (record/replay) and Cluster (Raft, a teaser for D5 (`subjects/distributed-systems/topics/d05-consensus-and-coordination.md`)); FIX (session vs application layer, QuickFIX/J) and kernel bypass, as awareness only.
 **Gotchas:** direct buffers freed only by GC; forgetting `flip()`; a blocking call on the event loop; Nagle on request/response; a JSON parser on the hot path; assuming UDP delivers, or in order.
 **Exit check:**
 1. Heap vs direct vs mapped memory: who allocates, who frees, what the GC sees.
 2. Why does a memory-mapped journal survive `kill -9` but not a power cut? What does `force()` buy?
 3. How does one Netty thread serve 10 000 connections, and what kills it?
 4. Why do trading systems use SBE or fixed layouts instead of JSON? Show your numbers.
-5. Aeron vs Kafka: what is each built for? (You'll answer it again in D7.)
+5. Aeron vs Kafka: what is each built for? (You'll answer it again in D7 (`subjects/distributed-systems/topics/d07-logs-messaging-and-streaming.md`).)
 
 #### S17 · Domain capstones: an exchange and a bidder ★ 💹📡
 **Goal:** one portfolio-grade project per flavour, measured. These become your interview stories ("tell me about a hard performance problem").
 **Concepts:** order book (price-time priority, price levels, limit/market/IOC orders, cancel/replace); the sequencer → matcher → publisher pipeline; event sourcing, snapshots and deterministic replay; hot standby; OpenRTB request/response; a 50 ms bidder budget split into steps; a targeting index; budget pacing (token bucket); frequency caps (exact vs sketches); win notices; logging to Kafka off the hot path.
-**Reading:** the LMAX architecture (Fowler's article, the QCon slides), an RTB system design walkthrough, the Aerospike AdTech reference architecture. Links in Market requirements.
+**Reading:** the LMAX architecture (Fowler's article, the QCon slides), an RTB system design walkthrough, the Aerospike AdTech reference architecture. Links in `reference/market-requirements.md`.
 **Exit check:**
 1. Why is the matching engine single-threaded, and how does it still handle millions of orders a second?
 2. How does deterministic replay give you recovery and a hot standby? What breaks determinism?
 3. Walk through your bidder's 50 ms budget, measured.
 4. Where does your order book spend its p99.99? Show the evidence.
-5. What changes to run the bidder in three regions? (Bridge to D9.)
+5. What changes to run the bidder in three regions? (Bridge to D9 (`subjects/distributed-systems/topics/d09-geo-distribution-and-high-availability.md`).)
 
 #### S18 · Mixed capstones and incident sims
 **Goal:** like CKAD's *Mixed and timed* phase. Real-sized problems, random order, timed, picked by Claude around the open weak spots. Includes two market-style incidents (H9 stale quotes, H10 bidder at peak).
-See S18 in the drill bank.
+See S18 in the drill bank (`subjects/java-concurrency/drills/`, topic `s18-mixed-capstones-and-incident-sims`).
 
 #### S19 · Final boss
 **Goal:** prove it to someone else.
 1. A 45-min mock interview (explain, code, debug a dump).
 2. A 20-min code review: a PR with 5 hidden concurrency bugs.
 3. **Market mocks** (J19.4): one trading-style (internals rapid fire, verbal algorithm, live coding, your latency story) and one AdTech-style (design + capacity estimate, then a deep dive).
-4. Teach-back: rewrite Java Memory Model and Concurrency from scratch, in your own words, no sources open. Claude reviews them like an interviewer would.
+4. Teach-back: rewrite `subjects/java-concurrency/reference/old-notes/java-memory-model.md` and `subjects/java-concurrency/reference/old-notes/concurrency.md` from scratch, in your own words, no sources open. Claude reviews them like an interviewer would.
 
 ### Idioms to type from memory
 Warm-up material. One per session, in rotation. Each must compile and run.
@@ -477,12 +477,12 @@ The traps every Java concurrency interview and incident comes back to. Each one 
 | Non-determinism breaks replay (wall clock, `HashMap` order) | J17.5 |
 
 ### Open questions
-- [ ] Where the drill code lives. Proposal: single-file labs in `Deep dives/Java Concurrency/labs/` (like `K8s/CKAD/labs/`), jcstress + JMH projects in a separate git repo outside the vault. Decide at S0
-- [ ] When the track starts. Decided by the gate in AGENTS, not by this file
+- [ ] Where the drill code lives. Proposal: single-file labs in `subjects/java-concurrency/labs/`, jcstress + JMH projects in a separate git repo outside this repo. Decide at S0
+- [ ] When the track starts. Decided by the gate in `AGENTS.md`, not by this file
 - [ ] A quiz game for the explain questions (like Admission Desk), once S3 is done
 - [ ] Linux-only drills (J15.7 affinity, `perf` on the JVM) run in the Performance track's Lima VM. Decide with P1
-- [ ] Libraries for S15–S17 (Disruptor, JCTools, Agrona, Aeron, SBE, Netty, HdrHistogram) go into the separate drill repo from S0, not the vault
+- [ ] Libraries for S15–S17 (Disruptor, JCTools, Agrona, Aeron, SBE, Netty, HdrHistogram) go into the separate drill repo from S0, not this repo
 
 
 ## Changes
-- 2026-12-10: migrated from the Obsidian vault unchanged (roadmap, 175 drills as drafts, lessons). Review pending: decide what stays, goes or gets added before the subject opens.
+- 2026-12-10: imported (roadmap, 175 drills as drafts, lessons). The plan text is unchanged except that links now point to repo paths. Review pending: decide what stays, goes or gets added before the subject opens.

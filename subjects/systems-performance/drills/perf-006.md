@@ -26,5 +26,5 @@ a provided access log (1 day). Answer: request rate over time, top 5 endpoints, 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P1.6, tags B, target 20 min, status ⏳.
+- Original id P1.6 (Oct 2026 plan); proof-ladder tags B; original target 20 min.
 

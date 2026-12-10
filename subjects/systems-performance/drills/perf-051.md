@@ -26,5 +26,5 @@ full TLS handshakes vs resumed sessions. Measure the cost per connection.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P6.10, tags M, target 15 min, status ⏳.
+- Original id P6.10 (Oct 2026 plan); proof-ladder tags M; original target 15 min.
 

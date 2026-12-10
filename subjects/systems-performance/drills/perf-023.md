@@ -26,5 +26,5 @@ legacy: P3.8
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P3.8, tags T E, target 25 min, status ⏳.
+- Original id P3.8 (Oct 2026 plan); proof-ladder tags T E; original target 25 min.
 - 🧪 = a lab file Claude prepares; 🔍 = a mystery lab (symptom only).

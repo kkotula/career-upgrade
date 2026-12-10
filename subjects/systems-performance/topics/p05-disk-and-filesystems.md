@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Disk: IOPS vs throughput vs latency, `fsync`, write-back, append-only logs, disk full
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 24); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 24); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** understand storage latency, durability and why some designs write so fast.

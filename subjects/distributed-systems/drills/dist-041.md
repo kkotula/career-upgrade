@@ -26,5 +26,5 @@ WAL + memtable + flush to a sorted file + reads across files.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X8.1, tags B, target 2 sessions, status ⏳.
+- Original id X8.1 (Oct 2026 plan); proof-ladder tags B; original target 2 sessions.
 

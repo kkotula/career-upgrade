@@ -26,5 +26,5 @@ legacy: X2.1
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X2.1, tags P B, target 25 min, status ⏳.
+- Original id X2.1 (Oct 2026 plan); proof-ladder tags P B; original target 25 min.
 

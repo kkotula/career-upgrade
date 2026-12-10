@@ -26,5 +26,5 @@ A CPU limit lowered in the last deploy (draws on: P8 throttling)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id G1, tags G, target untimed, status ⏳.
+- Original id G1 (Oct 2026 plan); proof-ladder tags G; original target untimed.
 

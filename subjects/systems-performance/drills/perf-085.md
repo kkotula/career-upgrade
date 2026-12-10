@@ -26,5 +26,5 @@ two transactions updating the same rows in opposite order (DB deadlock), then on
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P11.4, tags R T E, target 25 min, status ⏳.
+- Original id P11.4 (Oct 2026 plan); proof-ladder tags R T E; original target 25 min.
 

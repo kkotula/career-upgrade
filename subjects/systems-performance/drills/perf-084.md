@@ -26,5 +26,5 @@ HikariCP with pools of 4, 10 and 100 against Postgres on 4 cores, under load. Pr
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P11.3, tags P M E, target 30 min, status ⏳.
+- Original id P11.3 (Oct 2026 plan); proof-ladder tags P M E; original target 30 min.
 

@@ -26,5 +26,5 @@ count clicks per campaign per minute with late events (a small Kafka Streams or 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X7.4, tags B E, target 60 min, status ⏳.
+- Original id X7.4 (Oct 2026 plan); proof-ladder tags B E; original target 60 min.
 

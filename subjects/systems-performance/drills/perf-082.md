@@ -26,5 +26,5 @@ Postgres, 10 M rows, a slow query. Read `EXPLAIN ANALYZE`, add an index, predict
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P11.1, tags P F M, target 25 min, status ⏳.
+- Original id P11.1 (Oct 2026 plan); proof-ladder tags P F M; original target 25 min.
 

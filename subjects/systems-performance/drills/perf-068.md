@@ -26,5 +26,5 @@ step the arrival rate up on a lab service, plot p50/p99 against throughput, find
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P9.2, tags M T, target 30 min, status ⏳.
+- Original id P9.2 (Oct 2026 plan); proof-ladder tags M T; original target 30 min.
 

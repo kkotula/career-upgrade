@@ -26,5 +26,5 @@ make the load average reach ~8 two ways: 8 CPU spinners, then 8 processes in uni
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P3.2, tags P R E, target 15 min, status ⏳.
+- Original id P3.2 (Oct 2026 plan); proof-ladder tags P R E; original target 15 min.
 

@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Network and I/O models: RTT, bandwidth-delay product, TCP, Nagle, keep-alive, ports, backlog, DNS, TLS, epoll
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 23); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 23); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** see a network call as RTTs, windows and queues, and know the classic traps.

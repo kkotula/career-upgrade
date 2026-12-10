@@ -26,5 +26,5 @@ legacy: X4.1
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X4.1, tags P E, target 20 min, status ⏳.
+- Original id X4.1 (Oct 2026 plan); proof-ladder tags P E; original target 20 min.
 

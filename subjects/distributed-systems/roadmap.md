@@ -1,5 +1,5 @@
 # Distributed systems: roadmap
-> Baseline frozen 2026-10-27 (the Obsidian-vault plan, migrated 2026-12-10 unchanged). 13 stages; review pending before the subject opens.
+> Baseline frozen 2026-10-27 (the plan as written 25–27 Oct 2026, imported 2026-12-10). 13 stages; review pending before the subject opens.
 
 The stage topics are in `topics/` (id = stage, e.g. `d00-foundations-and-estimation`); drills in `drills/` (status `draft` until their stage opens).
 
@@ -7,20 +7,20 @@ The stage topics are in `topics/` (id = stage, e.g. `d00-foundations-and-estimat
 
 ## Distributed systems: from threads to geo-distributed clusters
 
-> [!warning] Parked track
-> Written 27 Oct 2026. Like Java concurrency roadmap and Systems performance roadmap, this file does **not** open the gate in AGENTS (Gate for parked tracks). It belongs to the parked *System design* track. CKAD stays first until the exam. This is the map, not the work.
+> **Warning: Parked track**
+> Written 27 Oct 2026. Like `subjects/java-concurrency/roadmap.md` and `subjects/systems-performance/roadmap.md`, this file does **not** open the gate in `AGENTS.md` § Gate for new subjects. It belongs to the parked *System design* track. CKAD stays first until the exam. This is the map, not the work.
 
 Files for this track:
 - **Roadmap** (this file): stages, reading, the combined order of all three tracks
-- Distributed drill bank: labs, estimation drills, design drills
-- Distributed weak spots
-- Why it exists: Market requirements. The phrase comes from RTB House's offer: "concurrent programming and distributed systems, **from threads to geo-distributed clusters**".
+- drills (`subjects/distributed-systems/drills/`): labs, estimation drills, design drills
+- Weak spots (in each topic file)
+- Why it exists: `reference/market-requirements.md`. The phrase comes from RTB House's offer: "concurrent programming and distributed systems, **from threads to geo-distributed clusters**".
 
 ### The three legs
 | Track | Scope | Question it answers |
 |---|---|---|
-| Java | One JVM | Is my code correct and fast with many threads? |
-| Performance | One box + the network around it | Where does the time go, and why does it fall over at 90%? |
+| Java (`subjects/java-concurrency/roadmap.md`) | One JVM | Is my code correct and fast with many threads? |
+| Performance (`subjects/systems-performance/roadmap.md`) | One box + the network around it | Where does the time go, and why does it fall over at 90%? |
 | **Distributed** (this) | Many machines, many regions | What happens when machines fail, clocks drift and the network lies? How do I design it? |
 
 Topics that live in Performance are **linked, not repeated** here: queueing (P2), TCP/HTTP internals (P6), load testing (P9), timeouts/retries/load shedding (P10), databases and caches in operation (P11), observability (P12).
@@ -34,11 +34,11 @@ Topics that live in Performance are **linked, not repeated** here: queueing (P2)
 6. Pass a 45–60 minute system design interview at a senior level.
 
 ### How this track works
-Same system as everything else: decided before the session, timed where it makes sense, one log line in Log.
+Same system as everything else: decided before the session, timed where it makes sense, one log line in the log (`data/log.jsonl`).
 Here the bottleneck is **reasoning under failure**. A design isn't done when it works on the happy path; it's done when you've said what happens when each piece dies, slows down or gets partitioned.
 
 #### Drill types
-The proof ladder from Java concurrency roadmap (The proof ladder) applies, plus the estimate rung from Performance. Tags:
+The proof ladder from `subjects/java-concurrency/roadmap.md` § The proof ladder applies, plus the estimate rung from Performance. Tags:
 
 | Tag | Type | What it means here |
 |---|---|---|
@@ -48,7 +48,7 @@ The proof ladder from Java concurrency roadmap (The proof ladder) applies, plus 
 | **V** | Verify | The checker (Maelstrom/Jepsen) passes under partitions, crashes and latency |
 | **E** | Explain | Out loud: the failure scenario, step by step, with a timeline drawing |
 | **R** | Read | A paper or chapter, then 5 questions from Claude, no notes |
-| **D** | Design | A timed design (45 min) with Claude as the interviewer, graded on the rubric in Distributed drill bank (Design rubric) |
+| **D** | Design | A timed design (45 min) with Claude as the interviewer, graded on the rubric in the design rubric (`subjects/distributed-systems/subject.md` § Design rubric) |
 
 #### Session format
 Same block: 2 × 25 min, hard stop, 1 pomodoro is the minimum.
@@ -118,7 +118,7 @@ flowchart TD
 
 #### D0 · Foundations and estimation
 **Goal:** think in partial failures and numbers from day one.
-**Concepts:** what makes a system distributed (partial failure, no global clock, unreliable network); the fallacies of distributed computing; system models: crash-stop vs crash-recovery vs Byzantine, synchronous vs asynchronous vs partially synchronous; the two generals problem; safety vs liveness; availability maths (nines, components in series and in parallel); estimation (QPS, storage, bandwidth, number of machines), building on P2.
+**Concepts:** what makes a system distributed (partial failure, no global clock, unreliable network); the fallacies of distributed computing; system models: crash-stop vs crash-recovery vs Byzantine, synchronous vs asynchronous vs partially synchronous; the two generals problem; safety vs liveness; availability maths (nines, components in series and in parallel); estimation (QPS, storage, bandwidth, number of machines), building on P2 (`subjects/systems-performance/topics/p02-numbers-and-queueing.md`).
 **Lab:** set up Maelstrom, write a small Java node library (read JSON from stdin, reply on stdout, message ids), pass Glomers *echo*.
 **Exit check:**
 1. A request to another node timed out. List everything that might have happened, and what you can and can't conclude.
@@ -129,7 +129,7 @@ flowchart TD
 
 #### D1 · Networks, RPC and protocols
 **Goal:** know what one network call really promises, and the protocols RTB House lists by name.
-**Concepts:** RPC vs local calls; at-most-once, at-least-once and "exactly-once" (an effect, not a delivery); idempotency keys and deduplication; timeouts and retries (deep dive in P10); DNS: TTLs, caching, GeoDNS, anycast; load balancing: L4 vs L7, round robin vs least-requests vs power of two choices, consistent client-side balancing; HTTP/1.1 vs HTTP/2 vs HTTP/3 (what each fixes); gRPC: deadlines, streaming, keep-alive; service discovery; cookies, third-party cookies and cookie syncing in AdTech; encoding and schema evolution (Avro, protobuf, SBE: compatibility rules). TCP internals stay in P6.
+**Concepts:** RPC vs local calls; at-most-once, at-least-once and "exactly-once" (an effect, not a delivery); idempotency keys and deduplication; timeouts and retries (deep dive in P10 (`subjects/systems-performance/topics/p10-overload-and-resilience.md`)); DNS: TTLs, caching, GeoDNS, anycast; load balancing: L4 vs L7, round robin vs least-requests vs power of two choices, consistent client-side balancing; HTTP/1.1 vs HTTP/2 vs HTTP/3 (what each fixes); gRPC: deadlines, streaming, keep-alive; service discovery; cookies, third-party cookies and cookie syncing in AdTech; encoding and schema evolution (Avro, protobuf, SBE: compatibility rules). TCP internals stay in P6 (`subjects/systems-performance/topics/p06-network-and-i-o-models.md`).
 **Lab:** Glomers *unique IDs*, then a Snowflake-style ID generator and its failure modes (clock going backwards).
 **Exit check:**
 1. A payment request times out. Is it safe to retry? Make it safe.
@@ -208,7 +208,7 @@ flowchart TD
 
 #### D8 · Storage engines and data stores
 **Goal:** know how each store in the offers stores bytes, so you can say why it was picked.
-**Concepts:** B-trees vs LSM trees (memtable, SSTables, compaction, write and read amplification, Bloom filters); the write-ahead log; row vs column storage, compression and vectorised execution (ClickHouse, BigQuery); inverted indexes (Elasticsearch); object storage (S3, MinIO); in-memory + SSD stores (Aerospike); choosing a store from access patterns. Operating them (indexes, pools, query plans) is P11.
+**Concepts:** B-trees vs LSM trees (memtable, SSTables, compaction, write and read amplification, Bloom filters); the write-ahead log; row vs column storage, compression and vectorised execution (ClickHouse, BigQuery); inverted indexes (Elasticsearch); object storage (S3, MinIO); in-memory + SSD stores (Aerospike); choosing a store from access patterns. Operating them (indexes, pools, query plans) is P11 (`subjects/systems-performance/topics/p11-data-layer.md`).
 **Lab:** a tiny LSM key-value store in Java: WAL, memtable, flush to sorted files, Bloom filter, one compaction strategy, crash recovery (reuses your J16.2 journal).
 **Exit check:**
 1. Why are LSM trees fast at writes, and what do they pay on reads?
@@ -219,7 +219,7 @@ flowchart TD
 
 #### D9 · Geo-distribution and high availability
 **Goal:** run in many regions and lose one without users noticing.
-**Concepts:** single-region vs active-passive vs active-active; data locality and data residency; routing users (GeoDNS, anycast, latency-based); cross-region replication and conflicts; failover, RTO and RPO; static stability; cell-based architecture and blast radius; shuffle sharding; tail latency at fan-out and hedged requests (the mechanics are in P10); graceful degradation (a bidder that bids less instead of failing); safe deployments across regions.
+**Concepts:** single-region vs active-passive vs active-active; data locality and data residency; routing users (GeoDNS, anycast, latency-based); cross-region replication and conflicts; failover, RTO and RPO; static stability; cell-based architecture and blast radius; shuffle sharding; tail latency at fan-out and hedged requests (the mechanics are in P10 (`subjects/systems-performance/topics/p10-overload-and-resilience.md`)); graceful degradation (a bidder that bids less instead of failing); safe deployments across regions.
 **Lab:** a 3-region simulation in Maelstrom (high latency between groups): measure what each replication choice from D3 costs in latency and in lost writes during a region partition.
 **Exit check:**
 1. Active-active vs active-passive for a bidder vs for an exchange. Why different?
@@ -241,7 +241,7 @@ flowchart TD
 
 #### D11 · Design studio: the market's systems
 **Goal:** design the systems from the offers, timed, with numbers. 8 sessions = about 12 designs.
-**Format:** 45 min, Claude as the interviewer, graded with the rubric. Each design ends with a one-page note in `System design/designs/`.
+**Format:** 45 min, Claude as the interviewer, graded with the rubric (`subjects/distributed-systems/subject.md` § Design rubric). Each design ends with a one-page note in `subjects/distributed-systems/labs/`.
 **The list** (order decided at the time; 📡💹 first):
 1. RTB bidder (DSP) at 1M bid requests/s in 3 regions, 50 ms budget 📡
 2. Ad impression and click aggregation (Kafka → ClickHouse), counts users can bill on 📡
@@ -261,7 +261,7 @@ flowchart TD
 #### D12 · Final boss: system design interviews
 1. **Three full mocks** (60 min each): AdTech-style (Claude picks from the 📡 list, with a capacity deep dive), trading-style (💹, with a latency and failover deep dive), and a generic big-tech one you haven't practised.
 2. **Cheat sheet:** write `Distributed systems cheat sheet.md` from memory: numbers, patterns, failure modes, trade-offs. Claude reviews it like an interviewer.
-3. Shared with Java's J19.4 market mocks: one week, two kinds of interviews.
+3. Shared with Java's J19.4 (`subjects/java-concurrency/drills/`, topic `s19-final-boss`) market mocks: one week, two kinds of interviews.
 
 ### Reading spine
 **Core (buy):**
@@ -279,7 +279,7 @@ flowchart TD
 **Optional:** Vitillo, *Understanding Distributed Systems* (2nd ed.), the gentlest overview. Petrov, *Database Internals* (D8). Narkhede et al., *Kafka: The Definitive Guide* (2nd ed., D7).
 
 ### Combined order (all three tracks)
-The three tracks share theory (happens-before, queueing, failure), so they're interleaved. One row = one stage. This table replaces the one in Systems performance roadmap (Combined order with the Java track).
+The three tracks share theory (happens-before, queueing, failure), so they're interleaved. One row = one stage. This table replaces the one in `subjects/systems-performance/roadmap.md` § Combined order with the Java track.
 
 #### Phase 1 · Foundations → M1 *Interview-viable*
 | # | Stage | Why here |
@@ -358,11 +358,10 @@ That's over a year of mornings **after** CKAD. That's fine:
 - **DSA isn't in these numbers.** Live coding is a gate for the trading offers, so DSA probably has to run alongside from about M1. That's a decision for a weekly review, not for this file (see open questions).
 
 ### Open questions
-- [ ] When the track starts. Decided by the gate in AGENTS, not by this file
+- [ ] When the track starts. Decided by the gate in `AGENTS.md`, not by this file
 - [ ] When DSA joins, and in what dose (proposal: from M1, 1 session a week of timed problems). Decide at a weekly review
-- [ ] `System design/Untitled/` is an empty folder. Deletion on hold (Krzysztof, 27 Oct)
-- [ ] Where design notes live: proposal `System design/designs/`, one note per design
+- [ ] Where design notes live: proposal `subjects/distributed-systems/labs/`, one note per design
 
 
 ## Changes
-- 2026-12-10: migrated from the Obsidian vault unchanged (roadmap, 69 drills as drafts). Review pending: decide what stays, goes or gets added before the subject opens.
+- 2026-12-10: imported (roadmap, 69 drills as drafts). The plan text is unchanged except that links now point to repo paths. Review pending: decide what stays, goes or gets added before the subject opens.

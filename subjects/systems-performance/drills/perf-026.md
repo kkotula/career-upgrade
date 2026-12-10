@@ -26,5 +26,5 @@ a program that reserves 1 GB and touches 100 MB. Predict VSZ and RSS, check with
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P4.1, tags P T, target 10 min, status ⏳.
+- Original id P4.1 (Oct 2026 plan); proof-ladder tags P T; original target 10 min.
 

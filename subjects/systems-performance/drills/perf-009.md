@@ -26,5 +26,5 @@ five estimates. e.g. servers for 20 000 req/s at 15 ms CPU each with 60% target 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P2.2, tags N, target 15 min, status ⏳.
+- Original id P2.2 (Oct 2026 plan); proof-ladder tags N; original target 15 min.
 

@@ -12,7 +12,7 @@ updated: 2026-12-10
 > CPU: user/sys, load average, run queue, context switches, IPC, branches, flame graphs, off-CPU
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 19); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 19); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** know where CPU time goes, and where time goes when it's **not** on the CPU.

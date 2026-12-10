@@ -26,5 +26,5 @@ Jay Kreps, *The Log*: 5 questions.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X7.R, tags R, target Wed 45, status ⏳.
+- Original id X7.R (Oct 2026 plan); proof-ladder tags R; original target Wed 45.
 

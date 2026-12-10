@@ -1,4 +1,4 @@
-> Old notes from the vault (written Jun 2026, not yet understood at the time; corrections in ../../lessons.md, 'Corrections to the existing notes'). Kept as reference.
+> Old notes (written Jun 2026, before the Oct 2026 restart; not fully understood at the time). Corrections: `subjects/java-concurrency/lessons.md`, section "Corrections to the existing notes". Kept as reference.
 
 
 ## Concepts
@@ -24,8 +24,8 @@ The system doesn't make any progress and threads are locked permanently.
 #### Consistent global order
 Multiple threads must always acquire locks in the same predefined order, when they need to acquire more than one lock. There needs to be an attribute or a hash of the object to determine the order acquiring locks. We can use object ID or any other attribute as long as we can compare values and acquire locks in the same order.
 
-> [!info]
-> Be very catious when using hashCode() as a way to compare objects. Two objects might have the same hashCode(), causing the hashCode1 < hashCode2 to always be false, thus leading to a deadlock. Refer to  System.identityHashCode()
+> **Note**
+> Be very catious when using hashCode() as a way to compare objects. Two objects might have the same hashCode(), causing the hashCode1 < hashCode2 to always be false, thus leading to a deadlock. Refer to System.identityHashCode() (`subjects/java-concurrency/reference/old-notes/java-concurrency-abstractions.md` § System.identityHashCode())
 
 ``` java
 void transfer(Account from, Account to, int amount) {  
@@ -58,7 +58,7 @@ Fairness requires the system to frequently 'park' and 'unpark' threads to mainta
 - Fair locks reduce "thundering herd" CPU spikes - CPU intensive as the CPU tries to manage many threads racing for one variable,
 - Examples: When first come, first serve is a business requirement
 
-**The context switching tax** - when a thread is `parked`, the CPU stops track of it. To `unpark` it, the OS has to reload thread's registers and stack into the CPU. This takes milliseconds. In the Non-Fair lock, the thread that is already running on the CPU (and hasn't been parked yet) can grab the lock and keep going. We save the tax of parking/unparking. That's why Non-Fair Locks outperform Fair Locks by a factor of 10 or more in a high-contention scenarios. 
+**The context switching tax** - when a thread is `parked`, the CPU stops track of it. To `unpark` it, the OS has to reload thread's registers and stack into the CPU. This takes milliseconds. In the Non-Fair lock, the thread that is already running on the CPU (and hasn't been parked yet) can grab the lock and keep going. We save the tax of parking/unparking. That's why Non-Fair Locks outperform Fair Locks by a factor of 10 or more in a high-contention scenarios. (`subjects/java-concurrency/reference/old-notes/concurrency.md` § Contention) 
 
 #### Cache coherence overhead and false sharing
 Modern CPUs use **L-caches** to speed up data access — instead of fetching from slow RAM every time, frequently used data is stored in small fixed-size chunks called **cache lines**.

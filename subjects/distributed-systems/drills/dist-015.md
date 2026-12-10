@@ -26,5 +26,5 @@ Glomers broadcast single-node, multi-node, then with partitions.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X3.1, tags B V, target 60 min, status ⏳.
+- Original id X3.1 (Oct 2026 plan); proof-ladder tags B V; original target 60 min.
 

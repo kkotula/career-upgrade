@@ -26,5 +26,5 @@ a lock with a lease, a holder that pauses 15 s (simulate a GC pause), a second h
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X2.3, tags R B F, target 30 min, status ⏳.
+- Original id X2.3 (Oct 2026 plan); proof-ladder tags R B F; original target 30 min.
 

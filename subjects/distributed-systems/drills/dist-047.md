@@ -26,5 +26,5 @@ simulate fan-out to 1, 10 and 100 backends with a 1% slow tail. Then add hedged 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X9.3, tags N B M, target 40 min, status ⏳.
+- Original id X9.3 (Oct 2026 plan); proof-ladder tags N B M; original target 40 min.
 

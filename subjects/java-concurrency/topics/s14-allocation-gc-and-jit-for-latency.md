@@ -12,11 +12,11 @@ updated: 2026-12-10
 > Allocation, GC and JIT for latency: zero-garbage hot paths, GC choice, warm-up, deopt
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 28); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 28); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** a hot path that allocates nothing in steady state, proven; a GC choice you can defend for a latency target; no surprises from the JIT.
-**Lesson:** L12.
+**Lesson:** L12 (`subjects/java-concurrency/lessons.md` § L12).
 **Tools:** async-profiler (`-e alloc`), JMH `-prof gc`, JFR allocation events, `-Xlog:gc*`, `-Xlog:safepoint`, `-XX:+PrintCompilation`, Epsilon GC, jHiccup, HdrHistogram.
 **Concepts:** allocation rate drives GC frequency; TLABs; escape analysis and when it fails; reuse vs pools vs flyweights; `long` fixed-point money; hidden allocations (boxing, lambdas capturing state, iterators, varargs, string concatenation, logging); GCs for latency: G1 pause goals, generational ZGC, generational Shenandoah (final in JDK 25), Epsilon as a "zero garbage" proof; safepoints and time-to-safepoint; the JIT: tiers, OSR, inlining, deoptimization, megamorphic calls; warm-up and JDK 24–25's AOT cache (JEP 483, 514, 515); `AlwaysPreTouch`, large pages.
 **Gotchas:** a "garbage-free" path that allocates in the logger; boxing in generics; streams and `Optional` on the hot path; slow first calls; a deopt storm after a rare branch; `currentTimeMillis` for latency.

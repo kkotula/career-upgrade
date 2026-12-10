@@ -26,5 +26,5 @@ Heap too small after a data change → GC death spiral (draws on: Java S11, P4)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id G4, tags G, target untimed, status ⏳.
+- Original id G4 (Oct 2026 plan); proof-ladder tags G; original target untimed.
 

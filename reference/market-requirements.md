@@ -1,7 +1,7 @@
 # Market requirements: high-performance JVM and distributed systems
-> Job offers analysed 2026-10-27 (RTB House, trading, London low-latency): what the market asks for. Migrated 2026-12-10 from the vault.
+> Job offers analysed 2026-10-27 (RTB House, trading, London low-latency): what the market asks for.
 
-What companies doing **hard** JVM work actually ask for, taken from real offers (Oct 2026). This note is the "why" behind three parked tracks: Java concurrency roadmap, Systems performance roadmap and Distributed systems roadmap. It changes no goal and opens no gate (see AGENTS (Gate for parked tracks)).
+What companies doing **hard** JVM work actually ask for, taken from real offers (Oct 2026). This note is the "why" behind three parked tracks: `subjects/java-concurrency/roadmap.md`, `subjects/systems-performance/roadmap.md` and `subjects/distributed-systems/roadmap.md`. It changes no goal and opens no gate (see `AGENTS.md` § Gate for new subjects).
 
 ## Sources
 | Offer | Flavour | Pay (B2B, net) | Link |
@@ -80,7 +80,7 @@ Design docs, leading cross-team projects, code review, explaining trade-offs cle
 
 ## What this means for the plan
 1. **The Java track was generic; now it has a direction.** Five stages added for low latency (S13–S17). See the roadmap's *Market lens*.
-2. **Performance track adopted** as the box-and-network leg (27 Oct; written 25 Oct, now in `Deep dives/Systems performance/`).
+2. **Performance track adopted** as the box-and-network leg (27 Oct; written 25 Oct, now `subjects/systems-performance/`).
 3. **New Distributed systems track** for the many-machines leg and the system design interview.
-4. Order and milestones across all three: Distributed systems roadmap (Combined order (all three tracks)).
+4. Order and milestones across all three: `subjects/distributed-systems/roadmap.md` § Combined order (all three tracks).
 5. **Nothing here starts before the gate opens.** CKAD first until the exam.

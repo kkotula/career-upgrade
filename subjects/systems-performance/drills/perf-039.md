@@ -26,5 +26,5 @@ a `biolatency` histogram during a mixed workload. Explain the two peaks.
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P5.6, tags T E, target 15 min, status ⏳.
+- Original id P5.6 (Oct 2026 plan); proof-ladder tags T E; original target 15 min.
 

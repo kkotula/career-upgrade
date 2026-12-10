@@ -26,5 +26,5 @@ a client sends a request; the reply never comes. Draw 5 different timelines that
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X0.5, tags E, target 10 min, status ⏳.
+- Original id X0.5 (Oct 2026 plan); proof-ladder tags E; original target 10 min.
 

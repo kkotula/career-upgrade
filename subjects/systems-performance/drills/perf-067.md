@@ -26,5 +26,5 @@ test a service that stalls for 1 s every 10 s with a closed-model tool (`wrk`, f
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P9.1, tags P M E, target 25 min, status ⏳.
+- Original id P9.1 (Oct 2026 plan); proof-ladder tags P M E; original target 25 min.
 

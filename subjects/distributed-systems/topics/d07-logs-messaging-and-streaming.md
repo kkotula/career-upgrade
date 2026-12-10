@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Logs, messaging, streaming: Kafka internals, delivery semantics, ordering, event sourcing, windows
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 36); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 36); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** know Kafka inside out, and when a log is the right backbone.

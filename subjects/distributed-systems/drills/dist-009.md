@@ -26,5 +26,5 @@ simulate random, round robin, least-loaded and power-of-two-choices balancing ov
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X1.4, tags B N E, target 30 min, status ⏳.
+- Original id X1.4 (Oct 2026 plan); proof-ladder tags B N E; original target 30 min.
 

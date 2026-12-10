@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Concurrent collections and blocking queues
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 15); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 15); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** pick the right collection, and know which compound actions are still yours to make atomic.

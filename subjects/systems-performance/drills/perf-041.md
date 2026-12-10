@@ -26,5 +26,5 @@ legacy: P5.C
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P5.C, tags R T F V, target 40 min, status ⏳.
+- Original id P5.C (Oct 2026 plan); proof-ladder tags R T F V; original target 40 min.
 - 🧪 = a lab file Claude prepares; 🔍 = a mystery lab (symptom only).

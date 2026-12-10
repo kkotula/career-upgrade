@@ -26,5 +26,5 @@ Unique ID generator
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X11.10, tags N D, target —, status ⏳.
+- Original id X11.10 (Oct 2026 plan); proof-ladder tags N D; original target —.
 

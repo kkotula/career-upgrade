@@ -26,5 +26,5 @@ rolling update under load: latency spikes after each new pod gets Ready (JIT war
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P8.6, tags R F V, target 30 min, status ⏳.
+- Original id P8.6 (Oct 2026 plan); proof-ladder tags R F V; original target 30 min.
 

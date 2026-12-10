@@ -26,5 +26,5 @@ legacy: P7.C
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P7.C, tags T E, target 40 min, status ⏳.
+- Original id P7.C (Oct 2026 plan); proof-ladder tags T E; original target 40 min.
 - 🧪 = a lab file Claude prepares; 🔍 = a mystery lab (symptom only).

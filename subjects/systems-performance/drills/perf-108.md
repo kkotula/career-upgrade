@@ -26,5 +26,5 @@ A hot key after a marketing campaign (draws on: P11)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id G11, tags G, target untimed, status ⏳.
+- Original id G11 (Oct 2026 plan); proof-ladder tags G; original target untimed.
 

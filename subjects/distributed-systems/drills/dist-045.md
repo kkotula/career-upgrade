@@ -26,5 +26,5 @@ your D3 store in 3 "regions" (high latency between groups). Latency and lost wri
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X9.1, tags P B M, target 2 sessions, status ⏳.
+- Original id X9.1 (Oct 2026 plan); proof-ladder tags P B M; original target 2 sessions.
 

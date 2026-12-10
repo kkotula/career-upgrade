@@ -26,5 +26,5 @@ raw latencies from 4 servers. Compute p50 and p99 per server and overall. Show w
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P2.5, tags E B, target 15 min, status ⏳.
+- Original id P2.5 (Oct 2026 plan); proof-ladder tags E B; original target 15 min.
 

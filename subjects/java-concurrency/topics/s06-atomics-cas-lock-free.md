@@ -12,12 +12,12 @@ updated: 2026-12-10
 > Atomics, CAS, lock-free, false sharing, `VarHandle`
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 11); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 11); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** understand what's under every lock-free structure, and measure it.
 **Market lens:** this is the foundation of the Disruptor (S15): sequences are padded `long`s published with release semantics. Treat false sharing and `setRelease`/`getAcquire` as **must know**, not optional. 💹📡
-**Lesson:** L6.
+**Lesson:** L6 (`subjects/java-concurrency/lessons.md` § L6).
 **Tool:** JMH (first benchmarks), JOL (field layout).
 **Concepts:** CAS loops, `AtomicInteger`/`Long`/`Reference`, `updateAndGet` re-running, `LongAdder` striping, ABA and `AtomicStampedReference`, a Treiber stack, false sharing and `@Contended`, `VarHandle` access modes (plain, opaque, acquire/release, volatile), spin locks, `Thread.onSpinWait()`.
 **Gotchas:** side effects inside `updateAndGet`; check-then-act across two atomics; `AtomicLong` as a hot counter under contention; two hot fields in the same cache line; acquire/release where a full fence is needed.

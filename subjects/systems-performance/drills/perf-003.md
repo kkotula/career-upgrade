@@ -26,5 +26,5 @@ build your own USE checklist note: CPU, memory, disk, network, and 3 software re
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P1.3, tags B, target 20 min, status ⏳.
+- Original id P1.3 (Oct 2026 plan); proof-ladder tags B; original target 20 min.
 

@@ -1,5 +1,5 @@
 # Systems performance: roadmap
-> Baseline frozen 2026-10-27 (the Obsidian-vault plan, migrated 2026-12-10 unchanged). 14 stages; review pending before the subject opens.
+> Baseline frozen 2026-10-27 (the plan as written 25–27 Oct 2026, imported 2026-12-10). 14 stages; review pending before the subject opens.
 
 The stage topics are in `topics/` (id = stage, e.g. `p01-methodology`); drills in `drills/` (status `draft` until their stage opens).
 
@@ -7,15 +7,15 @@ The stage topics are in `topics/` (id = stage, e.g. `p01-methodology`); drills i
 
 ## Systems performance: zero to hero
 
-> [!warning] Parked track
-> Written 25 Oct 2026 as the companion to Java concurrency roadmap. Same gate as Java: nothing here starts until the gate in AGENTS (Gate for parked tracks) opens, and CKAD stays first until the exam.
+> **Warning: Parked track**
+> Written 25 Oct 2026 as the companion to `subjects/java-concurrency/roadmap.md`. Same gate as Java: nothing here starts until the gate in `AGENTS.md` § Gate for new subjects opens, and CKAD stays first until the exam.
 
 Files for this track:
 - **Roadmap** (this file): stages, environment, the combined order with the Java track
-- Performance drill bank: drills, labs and game days
-- Performance lessons: theory lessons PL1–PL13
-- Performance weak spots
-- Adopted 27 Oct as the middle leg between Java concurrency roadmap (one JVM) and Distributed systems roadmap (many machines). Why: Market requirements
+- drills (`subjects/systems-performance/drills/`): drills, labs and game days
+- lessons (`subjects/systems-performance/lessons.md`): theory lessons PL1–PL13
+- Weak spots (in each topic file)
+- Adopted 27 Oct as the middle leg between `subjects/java-concurrency/roadmap.md` (one JVM) and `subjects/distributed-systems/roadmap.md` (many machines). Why: `reference/market-requirements.md`
 
 ### Why a second track
 Java teaches you to **write** correct, fast concurrent code. That's one process on one machine. Real performance problems usually sit somewhere else: in the CPU scheduler, the page cache, a TCP setting, a container's CPU quota, a database index, a retry policy, or the way a load test was run. This track covers everything around your code, in any language.
@@ -31,7 +31,7 @@ Java teaches you to **write** correct, fast concurrent code. That's one process 
 
 ### How this track works
 The same system as Java and CKAD: decided before the session, timed drills, one log line.
-The proof ladder from Java concurrency roadmap (The proof ladder) applies, with one extra rung for this track:
+The proof ladder from `subjects/java-concurrency/roadmap.md` § The proof ladder applies, with one extra rung for this track:
 
 | Rung | Tag | What it means here |
 |---|---|---|
@@ -46,7 +46,7 @@ The proof ladder from Java concurrency roadmap (The proof ladder) applies, with 
 Also **T** = tool drill, **B** = build, **G** = game day (live incident).
 
 #### Labs
-Most drills start with Claude setting up a **mystery**: a process, a pod or a service with a hidden problem. You get the symptom only (like `broken-market.yaml`). Rules:
+Most drills start with Claude setting up a **mystery**: a process, a pod or a service with a hidden problem. You get the symptom only. Rules:
 - Don't read the lab source before you have evidence from tools.
 - Write the hypothesis **before** each command, the same way you predict in drills.
 - The answer must include the evidence: the command and the line of output that proves it.
@@ -151,7 +151,7 @@ flowchart TD
 1. A box shows 200 MB free out of 16 GB. Is that a problem? How do you tell?
 2. Why is traversing a linked list slower than an array with the same data?
 3. Minor vs major faults: which one hurts, and when does each happen?
-4. What decides which process the OOM killer picks? How did Kubernetes QoS set that? (Link: Resource requirements (QoS classes).)
+4. What decides which process the OOM killer picks? How did Kubernetes QoS set that? (Link: QoS classes.)
 5. When does adding threads stop helping a memory-bound loop?
 
 #### P5 · Disk and filesystems
@@ -236,7 +236,7 @@ flowchart TD
 
 #### P13 · Game days
 **Goal:** live incidents under time pressure, on a system you didn't break yourself.
-Claude breaks the lab system while load is running; you get only a "pager" message. **Mitigate first** (target: 10 min), then **find the root cause** (target: 30 min), then a **postmortem** (10 lines). Each game day logs time-to-mitigate and time-to-root-cause. See the game day list.
+Claude breaks the lab system while load is running; you get only a "pager" message. **Mitigate first** (target: 10 min), then **find the root cause** (target: 30 min), then a **postmortem** (10 lines). Each game day logs time-to-mitigate and time-to-root-cause. See the game day list (`subjects/systems-performance/drills/`, topic `p13-game-days`).
 
 #### P14 · Final boss
 1. **Prediction vs reality:** design a small system on paper with capacity estimates, a predicted bottleneck and SLOs. Build a minimal version, load-test it, and compare with your predictions.
@@ -244,8 +244,8 @@ Claude breaks the lab system while load is running; you get only a "pager" messa
 3. **Your playbook:** write `Performance playbook.md`, your own checklist for live incidents. It's the real output of this track.
 
 ### Combined order with the Java track
-> [!warning] Superseded 27 Oct
-> The order of all three tracks now lives in Distributed systems roadmap (Combined order (all three tracks)). This table is kept for reference; Java's old S13/S14 are now S18/S19.
+> **Warning: Superseded 27 Oct**
+> The order of all three tracks now lives in `subjects/distributed-systems/roadmap.md` § Combined order (all three tracks). This table is kept for reference; Java's old S13/S14 are now S18/S19.
 
 The two tracks share theory (hardware, queueing, measurement), so they're interleaved. Do them in this order. Each row is one stage.
 
@@ -298,4 +298,4 @@ Core book: **Brendan Gregg, *Systems Performance*, 2nd ed.** (one-time purchase)
 
 
 ## Changes
-- 2026-12-10: migrated from the Obsidian vault unchanged (roadmap, 112 drills as drafts, lessons). Review pending: decide what stays, goes or gets added before the subject opens.
+- 2026-12-10: imported (roadmap, 112 drills as drafts, lessons). The plan text is unchanged except that links now point to repo paths. Review pending: decide what stays, goes or gets added before the subject opens.

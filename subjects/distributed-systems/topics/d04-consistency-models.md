@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Consistency models: linearizable → eventual, session guarantees, CAP, PACELC
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 17); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 17); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** name the guarantee a system gives, and how a checker proves it doesn't.

@@ -26,5 +26,5 @@ legacy: P1.5
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P1.5, tags E, target 5 min, status ⏳.
+- Original id P1.5 (Oct 2026 plan); proof-ladder tags E; original target 5 min.
 

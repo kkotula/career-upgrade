@@ -12,11 +12,11 @@ updated: 2026-12-10
 > Geo-distribution and HA: multi-region, GeoDNS/anycast, failover, cells, tail at scale
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 3, slot 41); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 3, slot 41); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** run in many regions and lose one without users noticing.
-**Concepts:** single-region vs active-passive vs active-active; data locality and data residency; routing users (GeoDNS, anycast, latency-based); cross-region replication and conflicts; failover, RTO and RPO; static stability; cell-based architecture and blast radius; shuffle sharding; tail latency at fan-out and hedged requests (the mechanics are in P10); graceful degradation (a bidder that bids less instead of failing); safe deployments across regions.
+**Concepts:** single-region vs active-passive vs active-active; data locality and data residency; routing users (GeoDNS, anycast, latency-based); cross-region replication and conflicts; failover, RTO and RPO; static stability; cell-based architecture and blast radius; shuffle sharding; tail latency at fan-out and hedged requests (the mechanics are in P10 (`subjects/systems-performance/topics/p10-overload-and-resilience.md`)); graceful degradation (a bidder that bids less instead of failing); safe deployments across regions.
 **Lab:** a 3-region simulation in Maelstrom (high latency between groups): measure what each replication choice from D3 costs in latency and in lost writes during a region partition.
 **Exit check:**
 1. Active-active vs active-passive for a bidder vs for an exchange. Why different?

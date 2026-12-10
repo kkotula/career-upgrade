@@ -1,4 +1,4 @@
-> Old notes from the vault (written Jun 2026, not yet understood at the time; corrections in ../../lessons.md, 'Corrections to the existing notes'). Kept as reference.
+> Old notes (written Jun 2026, before the Oct 2026 restart; not fully understood at the time). Corrections: `subjects/java-concurrency/lessons.md`, section "Corrections to the existing notes". Kept as reference.
 
 
 **Synchronization**

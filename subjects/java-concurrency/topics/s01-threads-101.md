@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Threads 101: start/join, states, daemon, interrupt, uncaught exceptions
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 2); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 2); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** a thread's whole life, with no surprises.

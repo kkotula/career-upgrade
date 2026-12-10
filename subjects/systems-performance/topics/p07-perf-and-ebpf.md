@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Advanced tracing: perf in depth, eBPF tools, `bpftrace`
 
 - **Related:** [roadmap](../roadmap.md) · [lessons](../lessons.md)
-- **Phase/order:** from the three-track combined order (phase 2, slot 26); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 2, slot 26); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** answer any "what is this process doing?" question at the kernel level, safely.

@@ -1,9 +1,9 @@
 # Theory lessons
-> Untimed theory lessons for this subject (migrated 2026-12-10 from the vault). Topics link here.
+> Untimed theory lessons for this subject (planned Oct 2026). Topic files link here.
 
-The untimed, understanding-first part of Java concurrency roadmap. Each lesson fits one learning block (Wed 45 min or Sat 90 min).
+The untimed, understanding-first part of `subjects/java-concurrency/roadmap.md`. Each lesson fits one learning block (Wed 45 min or Sat 90 min).
 
-> [!info] How a lesson runs
+> **Note: How a lesson runs**
 > 1. **Cold questions (5 min):** Claude asks the lesson's questions before teaching. You answer what you can. This is the baseline.
 > 2. **Teach + experiments:** short explanation, then an experiment where you **predict first**, run, compare.
 > 3. **Same questions again (5 min).** Then you write the answers into a note in your own words, not copied from the lesson.
@@ -66,7 +66,7 @@ The untimed, understanding-first part of Java concurrency roadmap. Each lesson f
 - That's why Java needs its own memory model: one set of rules that the JIT maps to each CPU's instructions.
 
 **Experiments:** `sysctl -a | grep -i cache` on the Mac. J3.3 (store buffering) shows `(0, 0)`. Preview of J6.7 (false sharing).
-**Read:** Paul McKenney, *Memory Barriers: a Hardware View for Software Hackers*. Jeff Preshing's blog: *Memory Reordering Caught in the Act*, *Acquire and Release Semantics*. Optional: Sorin, Hill, Wood, *A Primer on Memory Consistency and Cache Coherence*, ch. 2–5. Your earlier MESI and false-sharing notes in Concurrency (Cache coherence overhead and false sharing).
+**Read:** Paul McKenney, *Memory Barriers: a Hardware View for Software Hackers*. Jeff Preshing's blog: *Memory Reordering Caught in the Act*, *Acquire and Release Semantics*. Optional: Sorin, Hill, Wood, *A Primer on Memory Consistency and Cache Coherence*, ch. 2–5. Your earlier MESI and false-sharing notes in `subjects/java-concurrency/reference/old-notes/concurrency.md` § Cache coherence overhead and false sharing.
 
 ---
 
@@ -130,7 +130,7 @@ The untimed, understanding-first part of Java concurrency roadmap. Each lesson f
 - Uncontended `synchronized`: a CAS on the header (lightweight locking). Contended: the lock inflates to an `ObjectMonitor` with an entry list and a wait set. The JVM spins a bit (adaptive spinning) before parking.
 - Biased locking (deprecated JDK 15, removed later) made uncontended locks cheaper on old CPUs, but revoking bias needed safepoints. Modern CAS is cheap enough.
 - The JIT also removes locks: lock elision (object doesn't escape) and lock coarsening (merging neighbouring sections).
-- AQS: one `volatile int state`, a CLH-style queue of waiting nodes, and `LockSupport.park`/`unpark`. Exclusive mode (locks) vs shared mode (semaphores, latches). Fair = check `hasQueuedPredecessors()` first (see your note Java Concurrency Abstractions (Fairness)).
+- AQS: one `volatile int state`, a CLH-style queue of waiting nodes, and `LockSupport.park`/`unpark`. Exclusive mode (locks) vs shared mode (semaphores, latches). Fair = check `hasQueuedPredecessors()` first (see your note `subjects/java-concurrency/reference/old-notes/java-concurrency-abstractions.md` § Fairness).
 - `wait()` can return without `notify` (the spec allows it, and some OS primitives do it), and between `notify` and reacquiring the lock another thread can change the condition. Hence `while`.
 
 **Experiments:** J4.10 (JOL header), J1.6 bonus, J5.4.
@@ -306,7 +306,7 @@ Added 27 Oct for S15. Builds on L2 and L6.
 - LMAX architecture: input events are journaled and replicated in parallel, then one business-logic thread applies them to in-memory state. Determinism makes replay and standby possible.
 
 **Experiments:** J15.1–J15.6.
-**Read:** the LMAX Disruptor technical paper. Martin Fowler, *The LMAX Architecture*. Martin Thompson's *Mechanical Sympathy* blog (single writer, false sharing, smart batching). The LMAX QCon slides (in Market requirements). JCTools source for `SpscArrayQueue`.
+**Read:** the LMAX Disruptor technical paper. Martin Fowler, *The LMAX Architecture*. Martin Thompson's *Mechanical Sympathy* blog (single writer, false sharing, smart batching). The LMAX QCon slides (in `reference/market-requirements.md`). JCTools source for `SpscArrayQueue`.
 
 ## L14 · Off-heap memory and low-latency I/O
 Added 27 Oct for S16. The OS side is in the Performance track (PL6).
@@ -334,9 +334,9 @@ Found while planning (25 Oct). Your notes stay as they are until J19.3 (rewrite)
 
 | Note | What it says | Correction |
 |---|---|---|
-| Java Memory Model | Threads have a working memory that is flushed to shared memory on unlock and invalidated on lock | That's the pre-Java-5 model (JLS 2nd edition). Today's model is happens-before (L3). The flush picture is fine as a cartoon, but it can't explain `final` fields or acquire/release, and it suggests a "main memory" that caches don't really have |
-| Java Memory Model | Volatile: only the volatile field itself is reread / written through | A volatile write also orders **all earlier writes** before it, for any thread that reads that volatile and sees the value. That's what makes message passing work (J3.2) |
-| Concurrency (Fairness) | Unparking reloads registers and stack, "this takes milliseconds" | A context switch is a few **microseconds**, plus slower code afterwards while the caches warm up again. Still expensive compared with a ~20 ns uncontended lock |
-| Java Concurrency Abstractions (System.identityHashCode()) | Based on the memory address | In HotSpot it's generated (a thread-local random by default) and stored in the header the first time it's asked for; objects move during GC, so it can't be the address. It **can collide**: lock ordering by identity hash needs a tie-breaker lock (J4.6) |
-| Concurrency (Consistent global order) | Use object ID or "any other attribute" | Fine with a unique id. Without one, see the row above |
+| `subjects/java-concurrency/reference/old-notes/java-memory-model.md` | Threads have a working memory that is flushed to shared memory on unlock and invalidated on lock | That's the pre-Java-5 model (JLS 2nd edition). Today's model is happens-before (L3). The flush picture is fine as a cartoon, but it can't explain `final` fields or acquire/release, and it suggests a "main memory" that caches don't really have |
+| `subjects/java-concurrency/reference/old-notes/java-memory-model.md` | Volatile: only the volatile field itself is reread / written through | A volatile write also orders **all earlier writes** before it, for any thread that reads that volatile and sees the value. That's what makes message passing work (J3.2) |
+| `subjects/java-concurrency/reference/old-notes/concurrency.md` § Fairness | Unparking reloads registers and stack, "this takes milliseconds" | A context switch is a few **microseconds**, plus slower code afterwards while the caches warm up again. Still expensive compared with a ~20 ns uncontended lock |
+| `subjects/java-concurrency/reference/old-notes/java-concurrency-abstractions.md` § System.identityHashCode() | Based on the memory address | In HotSpot it's generated (a thread-local random by default) and stored in the header the first time it's asked for; objects move during GC, so it can't be the address. It **can collide**: lock ordering by identity hash needs a tie-breaker lock (J4.6) |
+| `subjects/java-concurrency/reference/old-notes/concurrency.md` § Consistent global order | Use object ID or "any other attribute" | Fine with a unique id. Without one, see the row above |
 | Both notes | Two different `#### Fairness` headings | Merge into one at the rewrite |

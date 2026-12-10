@@ -26,5 +26,5 @@ a Grafana dashboard with RED per endpoint and USE for the pod. Answer 5 question
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P12.2, tags B T, target 30 min, status ⏳.
+- Original id P12.2 (Oct 2026 plan); proof-ladder tags B T; original target 30 min.
 

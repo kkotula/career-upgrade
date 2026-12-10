@@ -26,5 +26,5 @@ a 1-hour soak in the background. Watch for slow growth: heap, file descriptors, 
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P9.4, tags T, target 20 min active, status ⏳.
+- Original id P9.4 (Oct 2026 plan); proof-ladder tags T; original target 20 min active.
 

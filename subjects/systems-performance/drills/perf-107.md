@@ -26,5 +26,5 @@ Ephemeral port exhaustion from a client without keep-alive (draws on: P6)
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id G10, tags G, target untimed, status ⏳.
+- Original id G10 (Oct 2026 plan); proof-ladder tags G; original target untimed.
 

@@ -26,5 +26,5 @@ reproduce lost update and write skew in Postgres at `READ COMMITTED` and `REPEAT
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id X10.1, tags P R F, target 40 min, status ⏳.
+- Original id X10.1 (Oct 2026 plan); proof-ladder tags P R F; original target 40 min.
 

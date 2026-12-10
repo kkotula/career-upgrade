@@ -12,7 +12,7 @@ updated: 2026-12-10
 > Replication: leader/follower, multi-leader, leaderless, quorums, gossip, CRDTs
 
 - **Related:** [roadmap](../roadmap.md)
-- **Phase/order:** from the three-track combined order (phase 1, slot 13); see `distributed-systems/roadmap.md`.
+- **Phase/order:** from the three-track combined order (phase 1, slot 13); see `subjects/distributed-systems/roadmap.md`.
 
 ## Plan (from the 2026-10-27 roadmap)
 **Goal:** know every way to keep copies, and exactly how each loses data.

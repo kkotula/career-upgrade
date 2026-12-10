@@ -26,5 +26,5 @@ write `Performance playbook.md`: your first-15-minutes checklist, USE/RED tables
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P14.3, tags -, target 2 sessions, status ⏳.
+- Original id P14.3 (Oct 2026 plan); proof-ladder tags -; original target 2 sessions.
 

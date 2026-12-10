@@ -26,5 +26,5 @@ a request calls 100 backends in parallel; each is slow (1 s) 1% of the time, els
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P2.6, tags N R, target 15 min, status ⏳.
+- Original id P2.6 (Oct 2026 plan); proof-ladder tags N R; original target 15 min.
 

@@ -26,5 +26,5 @@ in a pod with `limits.memory: 512Mi`, `limits.cpu: 1500m`: predict `MaxHeapSize`
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P8.3, tags P T, target 10 min, status ⏳.
+- Original id P8.3 (Oct 2026 plan); proof-ladder tags P T; original target 10 min.
 

@@ -26,5 +26,5 @@ three programs: a busy loop, one that `write()`s 1 byte at a time, one that `mma
 (to write when the stage opens)
 
 ## Claude notes (spoilers)
-- Migrated 2026-12-10 from the vault drill bank: id P3.1, tags P T, target 10 min, status ⏳.
+- Original id P3.1 (Oct 2026 plan); proof-ladder tags P T; original target 10 min.
 
