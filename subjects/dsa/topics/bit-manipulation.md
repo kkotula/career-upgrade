@@ -21,3 +21,4 @@ updated: 2026-12-10
 ## Notes
 
 ## Labs
+- [2026-12-neetcode](../labs/2026-12-neetcode/README.md): solutions in `python/bit-manipulation/` and `java/bit-manipulation/`

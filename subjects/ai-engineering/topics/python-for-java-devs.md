@@ -51,3 +51,4 @@ packaging/publishing, metaclasses, CPython internals.
 ## Notes
 
 ## Labs
+- [2026-12-python-basics](../labs/2026-12-python-basics/README.md): uv project layout, entry point, `greet.py` (aie-001)
