@@ -133,7 +133,9 @@ subjects/<subject>/
   subject.md           id, code, goal, deadline, weight, allowed tags
   roadmap.md           frozen baseline path + dated change log
   topics/<topic>.md    status, confidence, origin; weak spots, wins, notes
-  drills/<id>.md       one drill per file
+  drills/<id>.md       one drill per file (status draft = migrated, not polished yet)
+  lessons.md           untimed theory lessons, where the subject has them
+  reference/           the subject's source material kept as-is (e.g. old notes)
   labs/YYYY-MM-<slug>/ runnable evidence (code, manifests, findings.md)
 data/log.jsonl         append-only events: attempts, topic changes, sessions
 reviews/YYYY-qN.md     quarterly roll-ups, written from the log
@@ -205,6 +207,14 @@ Planned (v1/v2): `views/` with generated `today.md`, subject pages and
 - Kubernetes: he prefers `k edit` over `k patch`, and sets the context
   namespace instead of typing `-n`.
 - He wants real theory lessons alongside drills (e.g. Java concurrency).
+- **Recurring slip, every subject:** task values drift while typing (names, ports, file names,
+  punctuation; CKAD Oct–Dec, `aie-001` 2026-12-10). Habit to push: copy values from the task
+  instead of retyping, and read the expected output back before saying "done".
+- **The repo is the only source of truth.** No spreadsheets, Google Drive or other external
+  trackers (Krzysztof, 2026-12-10).
+- **Opening a paused subject:** review its roadmap with Krzysztof first, record the decisions
+  under the roadmap's Changes, polish the first stage's draft drills (`status: active`), then
+  set the subject's `status: active`.
 - Doesn't overcommit: agree the daily minimum first, extras only after.
 - English practice: when a recurring mistake shows up, point out one at the
   end of a reply in a single line (❌ → ✅). Not every reply, never typos.
