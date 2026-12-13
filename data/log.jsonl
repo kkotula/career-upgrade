@@ -2,3 +2,5 @@
 {"ts":"2026-12-10T07:21+01:00","type":"attempt","drill":"aie-001","result":"hard","min":10,"hints":2,"note":"argparse right first time; exact output drifted twice (lowercase h, missing !) and code went into hello.py instead of greet.py"}
 {"ts":"2026-12-09T16:30+01:00","type":"session","subject":"ai-engineering","min":20,"note":"Python module 1a: uv, project layout, entry point (minutes estimated from chat timestamps)"}
 {"ts":"2026-12-10T07:20+01:00","type":"session","subject":"ai-engineering","min":15,"note":"drill aie-001 greeter CLI (minutes estimated from chat timestamps)"}
+{"ts":"2026-12-10T08:32+01:00","type":"topic","topic":"ai-engineering/ai-fluency","status":"learning","confidence":1}
+{"ts":"2026-12-10T08:47+01:00","type":"attempt","drill":"aie-002","result":"fail","min":6}

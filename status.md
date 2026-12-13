@@ -1,6 +1,6 @@
 # Status
 
-> Goals, current focus, deadlines, next steps and parking lot. One page. Updated 2026-12-10.
+> Goals, current focus, deadlines, next steps and parking lot. One page. Updated 2026-12-13.
 
 ## Goals
 - **Job (2027):** a staff-level backend role, technically demanding, at a stable company with
@@ -13,17 +13,28 @@
 - **AI engineering:** the five Claude certifications in 2027, and real build/run/design skill
   with Claude.
 - **Alongside:** managerial and soft skills, not only technical ones.
+- **Direction (Krzysztof, 2026-12-13):** be an engineer who works on hard, real engineering
+  problems (high-scale, high-performance: JVM performance, distributed systems), not basic CRUD.
+  That is harder to replace by AI and is the work he finds meaningful. AI fluency is the
+  multiplier on top: all five Claude certifications stay, because more and more employers want
+  AI skills and, between similar Java candidates, the AI-certified one stands out. After the
+  Associate exam the main road is DSA and system design. `distributed-systems` opens early by
+  Krzysztof's decision (2026-12-13), not at the end-of-January review: roadmap review on Tue
+  2026-12-15, then `status: active` once its first stage's drafts are polished.
 - **How:** consistency over intensity (the working system in `AGENTS.md`).
 
 ## Current focus
 - **AI engineering with Claude** (`subjects/ai-engineering/`), from Thu 2026-12-10.
-  Five Claude certifications, all Wednesdays 08:00 Warsaw (check-in 07:30):
-  - 2027-01-27 Associate (CCAO-F)
+  Five Claude certifications. Associate moved earlier and booked (2026-12-13); the other four
+  stay on Wednesdays 08:00 Warsaw (check-in 07:30):
+  - **2026-12-18 (Fri) 07:00 Associate (CCAO-F)**, booked; was 2027-01-27
   - 2027-04-21 Developer – Foundations (CCDV-F)
   - 2027-05-26 Architect – Foundations (CCAR-F)
   - 2027-08-18 Developer – Professional (CCDV-P)
   - 2027-09-22 Architect – Professional (CCAR-P)
-  Phase 1 (to 27 Jan): Associate in Block A; Python in Block B through DSA.
+  Exam week W51 (`plans/2026-W51.md`), kept light: mornings DSA in Python, evenings about an
+  hour of Associate exam prep (reading + mocks).
+  After the exam: Python in Block B through DSA, and decide what Phase 2 (CCDV-F) starts with.
 - **DSA / NeetCode** (`subjects/dsa/`), from scratch, opened 2026-12-10 by Krzysztof's
   decision (job change). Block B: Python first, Java on the re-solve.
 - **CKAD:** exam taken 2026-12-09; result email due by the evening of 2026-12-10. Not tracked
@@ -83,3 +94,13 @@ Ideas that came up mid-session. Processed at each weekly review: drop, schedule 
   gained the week plan at session start, autonomy, scope-creep rule, gate update, link and
   commit conventions; `tools/schema.md` gained the topic lifecycle; Goals added here;
   `cu log` refuses draft and retired drills; DSA lab home; project ideas kept in `reference/`.
+- 2026-12-13: Associate readiness, all in claude.ai: mock Form A (Claude-written, 40 items) 93%;
+  CertSafari timed mock 42/50 (84%; D1 6/8, D2 10/10, D3 7/8, D4 7/9, D5 6/6, D6 6/9 = only
+  domain under 70%). Krzysztof decided he is ready and booked the Associate exam for Fri
+  2026-12-18 07:00 Warsaw (was 2027-01-27). W51 plan rewritten as a light exam week: DSA mornings,
+  ~1 h exam prep evenings (governance first, unseen Form B on Tue, nothing new on Thu).
+- 2026-12-13 (evening): career direction recorded under Goals: hard engineering problems as the
+  core, AI fluency as the multiplier, all five Claude certifications kept; DSA and system design
+  are the main road after the Associate exam.
+- 2026-12-13 (late): Krzysztof decided to open `distributed-systems` (system design) early,
+  starting with its roadmap review on Tue 2026-12-15 morning; lab work waits until after the exam.
