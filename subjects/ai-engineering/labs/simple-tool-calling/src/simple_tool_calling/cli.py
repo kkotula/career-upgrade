@@ -4,10 +4,11 @@ import sys
 from anthropic import Anthropic
 from dotenv import load_dotenv
 
+from simple_tool_calling.classifier import Classifier
 from simple_tool_calling.conversation import Conversation
 from simple_tool_calling.shopco import (
-    SHOPCO_TOOLBOX,
     SYSTEM_PROMPT,
+    build_toolbox,
 )
 
 
@@ -21,7 +22,10 @@ def main() -> None:
 
     client = Anthropic(api_key=api_key)
 
-    conversation = Conversation(client, "lab-user-1", SHOPCO_TOOLBOX, SYSTEM_PROMPT)
+    classifier = Classifier(client)
+    conversation = Conversation(
+        client, "lab-user-1", build_toolbox(classifier), SYSTEM_PROMPT
+    )
     while True:
         try:
             user_input = input("you > ").strip()

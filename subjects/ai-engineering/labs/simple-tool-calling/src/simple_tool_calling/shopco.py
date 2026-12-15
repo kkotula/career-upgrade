@@ -1,8 +1,21 @@
 import uuid
 
+from simple_tool_calling.classifier import Classifier
 from simple_tool_calling.toolbox import FunctionToolbox, Tool
 
-SYSTEM_PROMPT = "You're a support agent for ShopCo. Be brief. Never promise refunds. When the user asks a question you cannot answer or makes a request you cannot handle, escalate to the human support"
+SYSTEM_PROMPT = (
+    "You are the customer support assistant for ShopCo, an online shop. Reply in plain text "
+    "(no Markdown), in one to three short sentences.\n\n"
+    "When a customer describes a new problem, follow these steps in order:\n"
+    "1. Call classify_issue with the customer's message exactly as they wrote it. "
+    "Do this before anything else, and do not add your own assessment.\n"
+    "2. If they gave an order id, look it up with get_order. Never guess order details.\n"
+    "3. Answer using what you found. If the category is BILLING or the urgency is HIGH, "
+    "offer to escalate to a human agent.\n"
+    "4. Call escalate only after the customer agrees, then give them the ticket id.\n\n"
+    "You can't issue refunds or decide whether one is due; only the human team can, "
+    "so never promise or imply one."
+)
 
 get_order = {
     "name": "get_order",
@@ -27,6 +40,18 @@ escalate = {
     },
 }
 
+classify_issue = {
+    "name": "classify_issue",
+    "description": "Classify a customer's problem by category and urgency. Call this first "
+    "for every new problem, before answering or offering escalation. Pass the "
+    "customer's own words verbatim, not a summary or your own assessment.",
+    "input_schema": {
+        "type": "object",
+        "properties": {"description": {"type": "string"}},
+        "required": ["description"],
+    },
+}
+
 
 def exec_get_order(order_id) -> dict:
     print(f"Getting order {order_id} from a database")
@@ -39,9 +64,15 @@ def exec_escalate(order_id, issue_description) -> dict:
     return {"order_id": order_id, "ticket_id": ticket}
 
 
-SHOPCO_TOOLBOX = FunctionToolbox(
-    [
-        Tool(get_order, exec_get_order),
-        Tool(escalate, exec_escalate),
-    ]
-)
+def build_toolbox(classifier: Classifier) -> FunctionToolbox:
+    def exec_classifier_issue(description: str) -> dict:
+        print(f"Classifying: {description}")
+        return classifier.triage(description).model_dump()
+
+    return FunctionToolbox(
+        [
+            Tool(get_order, exec_get_order),
+            Tool(escalate, exec_escalate),
+            Tool(classify_issue, exec_classifier_issue),
+        ]
+    )
