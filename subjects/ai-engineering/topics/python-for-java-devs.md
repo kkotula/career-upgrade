@@ -6,7 +6,7 @@ status: learning
 confidence: 2
 origin: baseline
 added: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 # Python for Java developers
 > Parallel track in Block B, ~30 min, from 2026-12-10: uv and venvs, syntax and idioms vs Java, typing, dataclasses, exceptions, async, httpx, pytest, JSON
@@ -43,12 +43,17 @@ packaging/publishing, metaclasses, CPython internals.
 
 ## Weak spots
 - 2026-12-09/10: exact output drifts (missing `!`, then the whole `Hello, …!` greeting in aie-001). Read the expected output back before calling a task done.
+- 2026-12-14/15: values drift while typing, again (simple-tool-calling): `,` for `:` in dict literals twice (built sets: `metadata`, `handler`), `python-doten`, `.schemas` lost when pasting the loop, a trailing comma on the command line. Each looked like "nothing works". Copy names from the source; read the error's last line first.
+- 2026-12-14/15: Java reflexes: `parts = list[str]` (a type, not an empty list: hint after `:`, value after `=`), `import main from …` (JS order), `block.content.text` (one level too deep).
 
 ## Wins
 - 2026-12-09: module 1a done a day early: uv + Python 3.15 installed, `uv init` packaged layout read (pyproject.toml, .python-version, uv.lock, src/ package, `__init__.py`, `[project.scripts]` entry point), script vs entry point, `.venv` explained.
 - 2026-12-10: argparse parts of aie-001 right first time (positional, `store_true`, `type=int` + default).
+- 2026-12-14/15: simple-tool-calling lab working end to end: a tool-calling agent loop against the Claude API, moved to a src-layout package (`uv run simple-tool-calling`, `python -m`), `Toolbox` `Protocol` + `@dataclass(frozen=True)` `Tool` + `FunctionToolbox`, `Conversation` with constructor injection (client, toolbox, prompt), tested with a fake client; ruff as dev dependency. Commit 87efefd.
 
 ## Notes
+- 2026-12-14: building an app on day 4 (before modules 2–4) overloaded him: every line was new in two or three ways, and a full review table read as a verdict ("I'll never learn this"). What worked: one step per message, Java and Python side by side, checking each step before the next.
 
 ## Labs
 - [2026-12-python-basics](../labs/2026-12-python-basics/README.md): uv project layout, entry point, `greet.py` (aie-001)
+- [simple-tool-calling](../labs/simple-tool-calling/): ShopCo support agent with tool use; package layout, Protocol, dataclass, constructor injection (2026-12-14/15)
